@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script></head><body><script>
+// Kontroll: loeb .glb faili tagasi ja näitab selle mõõdud (ilma maapinna ja puudeta)
+const f = new URLSearchParams(location.search).get('f');
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(innerWidth, innerHeight); document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); S.background = new THREE.Color(0xeeeeee); S.add(new THREE.HemisphereLight(0xffffff, 0x888888, 1.0));
+const d = new THREE.DirectionalLight(0xffffff, 0.6); d.position.set(-30, 40, 40); S.add(d);
+window.loadGLB = b64 => { const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0)).buffer; new THREE.GLTFLoader().parse(bin, '', g => { S.add(g.scene); const bb = new THREE.Box3().setFromObject(g.scene), c = bb.getCenter(new THREE.Vector3()), sz = bb.getSize(new THREE.Vector3());
+  const cam = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.5, 1000); cam.position.set(c.x - sz.x * 0.4, c.y + sz.y * 1.5, c.z + Math.max(sz.x, sz.z) * 1.3); cam.lookAt(c);
+  R.render(S, cam); window.SIZE = [sz.x, sz.y, sz.z].map(v => +v.toFixed(2)); document.title = 'ok'; }, e => { document.title = 'err ' + e; }); };
+</script></body></html>

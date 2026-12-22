@@ -1,0 +1,44 @@
+[
+ {
+  "laik": 1,
+  "photo_xy": [
+   580,
+   1610
+  ],
+  "pind_m2": 321,
+  "mõõt_m": [
+   33.3,
+   14.4
+  ],
+  "torude_vööndis_m2": 2.1,
+  "kaugus_torude_vööndist_m": 0.0,
+  "sanitaarkaitsealas_m2": 0.0,
+  "kaitsealuses_pargis_m2": 0.0,
+  "kinnistust_väljas_m2": 0.0,
+  "keskpunkt": [
+   669222.9,
+   6471228.1
+  ]
+ },
+ {
+  "laik": 2,
+  "photo_xy": [
+   927,
+   1671
+  ],
+  "pind_m2": 331,
+  "mõõt_m": [
+   29.6,
+   15.3
+  ],
+  "torude_vööndis_m2": 0.0,
+  "kaugus_torude_vööndist_m": 1.7,
+  "sanitaarkaitsealas_m2": 0.0,
+  "kaitsealuses_pargis_m2": 0.0,
+  "kinnistust_väljas_m2": 0.0,
+  "keskpunkt": [
+   669274.3,
+   6471245.4
+  ]
+ }
+]

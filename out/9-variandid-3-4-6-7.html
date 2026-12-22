@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kaagvere peahoone: variandid 3, 4, 6 ja 7</title>
+<meta name="claude:search" content="Kaagvere mõisa peahoone mahuvariandid pärast eeskujude valikut: senised 3 (Torn ja rida) ja 4 (Langev hari) ning uued 6 (Viilurida, Riverview eeskujul) ja 7 (Ait ja langev tiib, Krøyers Pladsi eeskujul), kõik kuni 400 m² ehitisealuse pinnaga, rõdude ja lodžadega jõe poole; vaated, katuseplaanid, näitajad, mahumudel ja soovitus.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600&display=swap" rel="stylesheet"><style>
+:root{--bg:#f1f2ef;--surface:#ffffff;--ink:#1d2530;--muted:#5b6672;--line:#d5d9d6;--accent:#2f5d50;
+--ok:#1f6b45;--ok-bg:#dff0e6;--warn:#8a5a00;--warn-bg:#fbeecb;--bad:#a1271f;--bad-bg:#f8dcd8;--sheet:#fbfaf6;
+--f-display:'IBM Plex Serif',Georgia,serif;--f-body:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;--f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+/* paigutus: üks veerg, tehniline leht; joonised omaette keritavatel paberlehtedel */}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14181d;--surface:#1c2228;--ink:#e6e9ec;--muted:#9aa5b0;--line:#2f3841;--accent:#7fc0aa;
+--ok:#8fd9b0;--ok-bg:#173526;--warn:#f0c869;--warn-bg:#3a2e10;--bad:#f2a199;--bad-bg:#40191a;}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14181d;--surface:#1c2228;--ink:#e6e9ec;--muted:#9aa5b0;--line:#2f3841;--accent:#7fc0aa;
+--ok:#8fd9b0;--ok-bg:#173526;--warn:#f0c869;--warn-bg:#3a2e10;--bad:#f2a199;--bad-bg:#40191a;}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--f-display);font-weight:600;font-size:28px;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:0;text-wrap:balance}
+h3{font-size:15px;font-weight:600;margin:0}
+p{margin:0;max-width:72ch}.lead{color:var(--muted)}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+header{display:flex;flex-direction:column;gap:8px}
+.note{border-left:3px solid var(--warn);background:var(--warn-bg);color:var(--ink);padding:10px 14px;border-radius:0 6px 6px 0;font-size:14px}
+.note b{color:var(--warn)}
+section{display:flex;flex-direction:column;gap:12px}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;overflow-x:auto;padding:6px}
+.sheet svg{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+button{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--f-mono);font-size:13px;white-space:nowrap}
+tr.sum td{font-weight:600;background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill.ok{background:var(--ok-bg);color:var(--ok)}.pill.warn{background:var(--warn-bg);color:var(--warn)}.pill.bad{background:var(--bad-bg);color:var(--bad)}
+.kt{font-family:var(--f-mono);font-size:12px;color:var(--warn);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:75ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:22px;height:12px;display:inline-block;border:1px solid var(--line)}
+small{color:var(--muted)}
+
+h3{margin-top:6px}a{color:var(--accent)}</style></head>
+<body><main><header><span class="eyebrow">Kaagvere mõis · Mõisaköögi tee 7 · mahuvariandid 14.12.2026</span><h1>Kaagvere peahoone: variandid 3, 4, 6 ja 7</h1><p class="lead">Kaks uut varianti Teie valitud eeskujude põhjal, kahe senise kõrval. Ehitisealune pind kuni 400 m² koos rõdudega, hari kuni 14 m, torni koht läänes kõrgeim.</p></header><div class="note"><b>Mis on uut.</b> Variandid 3 ja 4 on samad mis eelmisel lehel. Variandid 6 ja 7 on uued ja tulevad Teie valitud eeskujudest: 6 näitest 3 (Riverview, Gdańsk), 7 näitest 1 (Krøyers Plads, Kopenhaagen). Vaatasin enne joonistamist mõlema fotosid (cobe.dk, archeyes.com); pilte siia lehele ei ole pandud, lingid on eeskujude lehel.</div><div class="note" style="border-left-color:var(--bad);background:var(--bad-bg)"><b style="color:var(--bad)">Rõdu sööb maja.</b> Määruse «Ehitise tehniliste andmete loetelu ja arvestamise alused» § 19 lg 5 järgi loetakse hoonealuse pinna sisse ka rõdu ja lodža projektsioon; terrassi ei loeta (lg 6 p 3). 400 m² piiri juures tähendab iga ruutmeeter konsoolrõdu üht ruutmeetrit vähem maja. Seepärast on variandis 6 rõdud 4,4 × 2,2 m ja maja 345,6 m²; variandis 7 on lodžad mahu sees. Maapealsed terrassid on kõigis variantides tasuta. Varasem lahtine küsimus selle kohta on sellega vastatud.</div><div class="note"><b>Mida eeskujudest sai võtta ja mida mitte.</b> Mõlemad on punasest tellisest, otsaviiluga vee poole, tumedate terasrõdudega. Kumbki ei lahenda põhjapoolset rõdu: Kaagveres on jõgi põhjas ja jõepoolne rõdu on varjus. Mõlemas uues variandis on seetõttu kõik ühikud läbi maja ja päike tuleb lõunast. Riverview valmis 2020 (apa.com.pl); eeskujude lehel puudus aasta.</div><section id="v3"><h2>Variant 3. Torn ja rida</h2><p class="lead">Kelpkatusega tornmaja korteritega, selle küljes langev bokside rida</p><p>Teie mõte kõige otsesemal kujul. Torni kohal seisab 11 × 12,5 m kelpkatusega kolmekorruseline tornmaja, mis astub fassaadist 1,5 m ette. Sellest ida poole jookseb kitsam (9,5 m) viilkatusega rida: kolm kahekorruselist ja kaks pooleteisekorruselist boksi.</p><h3>Vaade jõe poolt (tagaväljakult lõunasse; lääs paremal)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="start">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="start">valitsejamaja kõrgus u 9 m</text>
+<line x1="88.00" x2="23.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="88.00" x2="88.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="23.00" x2="23.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="55.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="17.40,17.50 3.80,17.50 3.80,14.10 10.60,8.50 17.40,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="10.60" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="10.60" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="60.00,17.50 48.00,17.50 48.00,12.95 60.00,12.95" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="60.30,12.95 47.70,12.95 47.70,8.96 60.30,8.96" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="60.00,17.50 48.00,17.50 48.00,17.05 60.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="60.00" x2="60.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="57.00" x2="57.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="54.00" x2="54.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="51.00" x2="51.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="48.00" x2="48.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="57.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="58.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="54.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="55.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="51.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="52.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="48.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="49.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="54.00" y="8.36" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,54</text>
+<text x="54.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 k + katusekorrus</text>
+<polygon points="75.00,17.50 60.00,17.50 60.00,10.85 75.00,10.85" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="75.30,10.85 59.70,10.85 59.70,6.86 75.30,6.86" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="75.00,17.50 60.00,17.50 60.00,17.05 75.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="75.00" x2="75.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="72.00" x2="72.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="69.00" x2="69.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="66.00" x2="66.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="63.00" x2="63.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="60.00" x2="60.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="72.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="72.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="72.45" x2="74.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="73.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="69.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="69.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="69.45" x2="71.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="70.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="66.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="66.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="66.45" x2="68.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="67.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="63.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="63.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="63.45" x2="65.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="64.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="60.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="60.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="60.45" x2="62.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="61.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="67.50" y="6.26" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+10,64</text>
+<text x="67.50" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k + katusekorrus</text>
+<polygon points="86.00,17.50 75.00,17.50 75.00,7.75 86.00,7.75" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="86.30,7.75 74.70,7.75 80.50,3.90" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="86.00,17.50 75.00,17.50 75.00,17.05 86.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="86.00" x2="86.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="83.25" x2="83.25" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="80.50" x2="80.50" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="77.75" x2="77.75" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="75.00" x2="75.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="83.72" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="83.72" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.57" x2="85.68" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="83.72" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.57" x2="85.68" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.97" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="80.97" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.82" x2="82.93" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.97" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.82" x2="82.93" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="78.22" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="78.22" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="78.07" x2="80.18" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="78.22" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="78.07" x2="80.18" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="75.47" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="75.47" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="75.32" x2="77.43" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="75.47" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="75.32" x2="77.43" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="80.50" y="3.30" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,60</text>
+<text x="80.50" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k + katusekorrus</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Vaade esiväljakult (põhja poole; lääs vasakul)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="end">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="end">valitsejamaja kõrgus u 9 m</text>
+<line x1="3.00" x2="68.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="3.00" x2="3.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="68.00" x2="68.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="35.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="73.60,17.50 87.20,17.50 87.20,14.10 80.40,8.50 73.60,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="80.40" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="80.40" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="31.00,17.50 43.00,17.50 43.00,12.95 31.00,12.95" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="30.70,12.95 43.30,12.95 43.30,8.96 30.70,8.96" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="31.00,17.50 43.00,17.50 43.00,17.05 31.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="31.00" x2="31.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="34.00" x2="34.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="37.00" x2="37.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="40.00" x2="40.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="43.00" x2="43.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="31.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="32.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="34.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="35.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="37.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="38.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="40.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="41.10" y="10.78" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="37.00" y="8.36" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,54</text>
+<text x="37.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 k + katusekorrus</text>
+<polygon points="16.00,17.50 31.00,17.50 31.00,10.85 16.00,10.85" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="15.70,10.85 31.30,10.85 31.30,6.86 15.70,6.86" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="16.00,17.50 31.00,17.50 31.00,17.05 16.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="16.00" x2="16.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="19.00" x2="19.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="22.00" x2="22.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="25.00" x2="25.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="28.00" x2="28.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="31.00" x2="31.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="16.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="16.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="19.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="19.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="22.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="22.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="25.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="25.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="28.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="28.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="29.10" y="8.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="23.50" y="6.26" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+10,64</text>
+<text x="23.50" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k + katusekorrus</text>
+<polygon points="5.00,17.50 16.00,17.50 16.00,7.75 5.00,7.75" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="4.70,7.75 16.30,7.75 10.50,3.90" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="5.00,17.50 16.00,17.50 16.00,17.05 5.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="5.00" x2="5.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="7.75" x2="7.75" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="10.50" x2="10.50" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="13.25" x2="13.25" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="16.00" x2="16.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="5.83" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.83" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.83" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.57" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.57" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.57" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.32" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.32" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.32" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.07" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.07" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.07" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="10.50" y="3.30" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,60</text>
+<text x="10.50" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k + katusekorrus</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Katuseplaan hoonestusalal</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 36.0" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<defs><pattern id="h3" width="0.9" height="0.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="0.9" stroke="#2f5d50" stroke-width="0.14"/></pattern><pattern id="s3" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><circle cx="0.5" cy="0.5" r="0.28" fill="#8d887c"/><circle cx="1.25" cy="1.2" r="0.22" fill="#8d887c"/></pattern></defs>
+<rect width="91.0" height="36.0" fill="#fbfaf6"/>
+<rect x="3.00" y="9.00" width="65.00" height="18.00" fill="none" stroke="#5b6672" stroke-width="0.14" stroke-dasharray="0.9 0.6"/>
+<text x="67.40" y="8.30" font-size="1.05" text-anchor="end" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala põhiosa u 65 × 18 m</text>
+<line x1="35.50" y1="34.50" x2="35.50" y2="2.60" stroke="#a1271f" stroke-width="0.12" stroke-dasharray="1.4 0.5 0.3 0.5"/>
+<text x="36.10" y="33.80" font-size="1.0" text-anchor="start" fill="#a1271f" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">ala kesktelg</text>
+<rect x="5.00" y="8.90" width="11.00" height="2.60" fill="url(#h3)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="5.00" y="11.50" width="11.00" height="12.50" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="10.50" y1="18.50" x2="10.50" y2="17.00" stroke="#fbfaf6" stroke-width="0.3" />
+<line x1="5.00" y1="24.00" x2="10.50" y2="18.50" stroke="#fbfaf6" stroke-width="0.16" />
+<line x1="16.00" y1="24.00" x2="10.50" y2="18.50" stroke="#fbfaf6" stroke-width="0.16" />
+<line x1="5.00" y1="11.50" x2="10.50" y2="17.00" stroke="#fbfaf6" stroke-width="0.16" />
+<line x1="16.00" y1="11.50" x2="10.50" y2="17.00" stroke="#fbfaf6" stroke-width="0.16" />
+<text x="10.50" y="25.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">5 korterit</text>
+<text x="10.50" y="26.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">11,0 × 12,5 m</text>
+<rect x="16.00" y="10.40" width="15.00" height="2.60" fill="url(#h3)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="16.00" y="13.00" width="15.00" height="9.50" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="16.00" y1="17.75" x2="31.00" y2="17.75" stroke="#fbfaf6" stroke-width="0.3" />
+<line x1="21.00" y1="22.50" x2="21.00" y2="13.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="26.00" y1="22.50" x2="26.00" y2="13.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<text x="23.50" y="24.00" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 boksi</text>
+<text x="23.50" y="25.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">15,0 × 9,5 m</text>
+<rect x="31.00" y="10.40" width="12.00" height="2.60" fill="url(#h3)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="31.00" y="13.00" width="12.00" height="9.50" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="31.00" y1="17.75" x2="43.00" y2="17.75" stroke="#fbfaf6" stroke-width="0.3" />
+<line x1="37.00" y1="22.50" x2="37.00" y2="13.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<text x="37.00" y="24.00" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 boksi</text>
+<text x="37.00" y="25.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">12,0 × 9,5 m</text>
+<text x="5.30" y="7.60" font-size="1.0" text-anchor="start" fill="#2f5d50" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">terrassid ja rõdud jõe poole</text>
+<text x="57.50" y="16.80" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">idaosa jääb vabaks:</text>
+<text x="57.50" y="18.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">vaade valitsejamajast jõele</text>
+<text x="35.50" y="1.20" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↑ tagaväljaku terrassid · Emajõgi (põhi)</text>
+<text x="17.00" y="35.10" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↓ esiväljak · künnapuu</text>
+<text x="90.00" y="35.10" font-size="1.2" text-anchor="end" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja ↘ u 45 m</text>
+<rect x="71.50" y="2.30" width="5.00" height="0.50" fill="#1d2530" stroke="#1d2530" stroke-width="0.08" />
+<rect x="76.50" y="2.30" width="5.00" height="0.50" fill="#fff" stroke="#1d2530" stroke-width="0.08" />
+<text x="71.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">0</text>
+<text x="76.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">5</text>
+<text x="81.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">10</text>
+<text x="82.50" y="2.80" font-size="1.0" text-anchor="start" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">m</text>
+<path d="M88.50 2.50 l-1 3.2 l1 -0.7 l1 0.7 z" fill="#1d2530"/>
+<text x="88.50" y="2.00" font-size="1.3" text-anchor="middle" fill="#1d2530" font-weight="700" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">N</text>
+</svg></div><div class="grid"><div class="card"><h3>Näitajad</h3><div class="tw"><table><thead><tr><th>Näitaja</th><th class="num">Väärtus</th></tr></thead><tbody><tr><td>Ehitisealune pind</td><td class="num">394,0 m²</td></tr><tr><td>Gabariit</td><td class="num">38,0 × 12,5 m</td></tr><tr><td>Kolmekorruseline osa</td><td class="num">34,9 %</td></tr><tr><td>Harja kõrgused läänest itta</td><td class="num">+13,60 / +10,64 / +8,54</td></tr><tr><td>BTA (hinnang)</td><td class="num">1045 m²</td></tr><tr><td>Netopind (hinnang)</td><td class="num">818 m²</td></tr><tr><td>Ühikuid</td><td class="num">u 10 (5 korterit, 5 boksi)</td></tr><tr><td>Keskmine ühik</td><td class="num">u 82 m²</td></tr><tr><td>Rõdu- ja lodžapind kokku</td><td class="num">ei ole joonistatud</td></tr><tr><td>Väliskest / BTA</td><td class="num">1,29</td></tr><tr><td>Ehituskulu teiste suhtes</td><td class="num">madal kuni keskmine</td></tr><tr><td>MKA risk</td><td class="num">väike kuni keskmine</td></tr></tbody></table></div></div><div class="card"><h3>Tugevused</h3><ul><li>Hübriid tekib loomulikult: tornmajas on viis korterit ühe trepikoja ja liftiga, reas viis oma ukse ja oma maapealse jõeterrassiga boksi.</li><li>Kõik boksid on läbi maja: elutuba ja sissepääs lõunas, terrass ja vaade põhjas. Teist trepikoda ei ole vaja.</li><li>Torn loeb tornina (kelpkatus, eenduv maht), mitte lihtsalt kõrgema otsana. See markeerib ajaloolist peahoonet ilma seda kopeerimata.</li><li>Kitsam rida on odavam sille ja jätab terrasside ette rohkem ruumi.</li></ul><h3>Nõrgad kohad</h3><ul><li>Kaks katusetüüpi (kelp ja viil) ning kaks sillet: veidi kallim kui variant 1.</li><li>Tornmaja viis korterit on väikesed (keskmiselt u 65 m²) ja neist osa avaneb ühele poole.</li><li>Bokside rida võib MKA silmis jälle ridaelamut meenutada; torn peab olema selgelt peamine maht.</li></ul></div></div></section><section id="v4"><h2>Variant 4. Langev hari</h2><p class="lead">Üks katus, mille hari ja räästas langevad ühtlaselt läänest itta</p><p>Võistlustöö moodi julge variant: üks 38 m pikkune viilkatus, mille hari langeb ühtlaselt +13,43 m pealt +8,23 m peale ja räästas koos sellega. Astmeid ei ole, on üks kaldu joon nagu Teie rohelisel joonel, kui see sirgeks tõmmata.</p><h3>Vaade jõe poolt (tagaväljakult lõunasse; lääs paremal)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="start">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="start">valitsejamaja kõrgus u 9 m</text>
+<line x1="88.00" x2="23.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="88.00" x2="88.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="23.00" x2="23.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="55.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="17.40,17.50 3.80,17.50 3.80,14.10 10.60,8.50 17.40,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="10.60" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="10.60" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="86.00,17.50 48.00,17.50 48.00,12.95 86.00,7.75" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="86.30,7.75 47.70,12.95 47.70,9.27 86.30,4.07" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="86.00,17.50 48.00,17.50 48.00,17.05 86.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="86.00" x2="86.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="83.08" x2="83.08" y1="17.05" y2="8.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="80.15" x2="80.15" y1="17.05" y2="8.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="77.23" x2="77.23" y1="17.05" y2="8.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="74.31" x2="74.31" y1="17.05" y2="9.35" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="71.38" x2="71.38" y1="17.05" y2="9.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="68.46" x2="68.46" y1="17.05" y2="10.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="65.54" x2="65.54" y1="17.05" y2="10.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="62.62" x2="62.62" y1="17.05" y2="10.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="59.69" x2="59.69" y1="17.05" y2="11.35" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="56.77" x2="56.77" y1="17.05" y2="11.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="53.85" x2="53.85" y1="17.05" y2="12.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="50.92" x2="50.92" y1="17.05" y2="12.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="48.00" x2="48.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="83.64" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="83.64" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.49" x2="85.59" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="83.64" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.49" x2="85.59" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="84.14" y="5.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="80.72" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="80.72" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.57" x2="82.67" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.72" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.57" x2="82.67" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="81.22" y="6.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="77.79" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="77.79" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="77.64" x2="79.74" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="78.29" y="6.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="74.87" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="74.87" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="74.72" x2="76.82" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="75.37" y="7.11" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="71.95" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="71.95" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="71.80" x2="73.90" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="72.45" y="7.51" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="69.02" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="69.02" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="68.87" x2="70.97" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="69.52" y="7.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="66.10" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="66.10" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="65.95" x2="68.05" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="66.60" y="8.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="63.18" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="63.18" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="63.03" x2="65.13" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="63.68" y="8.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="60.25" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="60.25" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="60.10" x2="62.20" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="60.75" y="9.11" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="57.33" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="57.33" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="57.18" x2="59.28" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="57.83" y="9.51" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="54.41" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="54.91" y="9.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="51.48" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="51.98" y="10.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="48.56" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="49.06" y="10.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="82.50" y="3.47" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,43</text>
+<text x="51.50" y="8.37" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,23</text>
+<text x="67.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k → 1 k + katusekorrus</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Vaade esiväljakult (põhja poole; lääs vasakul)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="end">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="end">valitsejamaja kõrgus u 9 m</text>
+<line x1="3.00" x2="68.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="3.00" x2="3.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="68.00" x2="68.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="35.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="73.60,17.50 87.20,17.50 87.20,14.10 80.40,8.50 73.60,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="80.40" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="80.40" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="5.00,17.50 43.00,17.50 43.00,12.95 5.00,7.75" fill="#e9dfcf" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="4.70,7.75 43.30,12.95 43.30,9.27 4.70,4.07" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="5.00,17.50 43.00,17.50 43.00,17.05 5.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="5.00" x2="5.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="7.92" x2="7.92" y1="17.05" y2="8.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="10.85" x2="10.85" y1="17.05" y2="8.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="13.77" x2="13.77" y1="17.05" y2="8.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="16.69" x2="16.69" y1="17.05" y2="9.35" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="19.62" x2="19.62" y1="17.05" y2="9.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="22.54" x2="22.54" y1="17.05" y2="10.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="25.46" x2="25.46" y1="17.05" y2="10.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="28.38" x2="28.38" y1="17.05" y2="10.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="31.31" x2="31.31" y1="17.05" y2="11.35" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="34.23" x2="34.23" y1="17.05" y2="11.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="37.15" x2="37.15" y1="17.05" y2="12.15" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="40.08" x2="40.08" y1="17.05" y2="12.55" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="43.00" x2="43.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="5.91" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.91" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.91" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="6.06" y="5.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="8.83" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.83" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.98" y="6.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="11.76" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.76" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.91" y="6.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="14.68" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.68" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.83" y="7.11" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="17.60" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.60" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.75" y="7.51" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="20.53" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.53" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.68" y="7.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="23.45" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.45" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.60" y="8.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="26.37" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.37" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.52" y="8.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="29.30" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="29.30" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="29.45" y="9.11" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="32.22" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="32.37" y="9.51" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="35.14" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="35.29" y="9.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="38.07" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="38.22" y="10.31" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="40.99" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="41.14" y="10.71" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="8.50" y="3.47" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,43</text>
+<text x="39.50" y="8.37" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,23</text>
+<text x="24.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k → 1 k + katusekorrus</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Katuseplaan hoonestusalal</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 36.0" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<defs><pattern id="h4" width="0.9" height="0.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="0.9" stroke="#2f5d50" stroke-width="0.14"/></pattern><pattern id="s4" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><circle cx="0.5" cy="0.5" r="0.28" fill="#8d887c"/><circle cx="1.25" cy="1.2" r="0.22" fill="#8d887c"/></pattern></defs>
+<rect width="91.0" height="36.0" fill="#fbfaf6"/>
+<rect x="3.00" y="9.00" width="65.00" height="18.00" fill="none" stroke="#5b6672" stroke-width="0.14" stroke-dasharray="0.9 0.6"/>
+<text x="67.40" y="8.30" font-size="1.05" text-anchor="end" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala põhiosa u 65 × 18 m</text>
+<line x1="35.50" y1="34.50" x2="35.50" y2="2.60" stroke="#a1271f" stroke-width="0.12" stroke-dasharray="1.4 0.5 0.3 0.5"/>
+<text x="36.10" y="33.80" font-size="1.0" text-anchor="start" fill="#a1271f" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">ala kesktelg</text>
+<rect x="5.00" y="10.15" width="38.00" height="2.60" fill="url(#h4)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="5.00" y="12.75" width="38.00" height="10.50" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="5.00" y1="18.00" x2="43.00" y2="18.00" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="24.00" y="24.75" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 12 ühikut</text>
+<text x="24.00" y="26.15" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">38,0 × 10,5 m</text>
+<text x="5.30" y="8.85" font-size="1.0" text-anchor="start" fill="#2f5d50" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">terrassid ja rõdud jõe poole</text>
+<text x="57.50" y="16.80" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">idaosa jääb vabaks:</text>
+<text x="57.50" y="18.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">vaade valitsejamajast jõele</text>
+<text x="35.50" y="1.20" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↑ tagaväljaku terrassid · Emajõgi (põhi)</text>
+<text x="17.00" y="35.10" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↓ esiväljak · künnapuu</text>
+<text x="90.00" y="35.10" font-size="1.2" text-anchor="end" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja ↘ u 45 m</text>
+<rect x="71.50" y="2.30" width="5.00" height="0.50" fill="#1d2530" stroke="#1d2530" stroke-width="0.08" />
+<rect x="76.50" y="2.30" width="5.00" height="0.50" fill="#fff" stroke="#1d2530" stroke-width="0.08" />
+<text x="71.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">0</text>
+<text x="76.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">5</text>
+<text x="81.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">10</text>
+<text x="82.50" y="2.80" font-size="1.0" text-anchor="start" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">m</text>
+<path d="M88.50 2.50 l-1 3.2 l1 -0.7 l1 0.7 z" fill="#1d2530"/>
+<text x="88.50" y="2.00" font-size="1.3" text-anchor="middle" fill="#1d2530" font-weight="700" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">N</text>
+</svg></div><div class="grid"><div class="card"><h3>Näitajad</h3><div class="tw"><table><thead><tr><th>Näitaja</th><th class="num">Väärtus</th></tr></thead><tbody><tr><td>Ehitisealune pind</td><td class="num">399,0 m²</td></tr><tr><td>Gabariit</td><td class="num">38,0 × 10,5 m</td></tr><tr><td>Kolmekorruseline osa</td><td class="num">11,5 %</td></tr><tr><td>Harja kõrgused läänest itta</td><td class="num">+13,43 → +8,23</td></tr><tr><td>BTA (hinnang)</td><td class="num">1095 m²</td></tr><tr><td>Netopind (hinnang)</td><td class="num">789 m²</td></tr><tr><td>Ühikuid</td><td class="num">u 12</td></tr><tr><td>Keskmine ühik</td><td class="num">u 66 m²</td></tr><tr><td>Rõdu- ja lodžapind kokku</td><td class="num">ei ole joonistatud</td></tr><tr><td>Väliskest / BTA</td><td class="num">1,11</td></tr><tr><td>Ehituskulu teiste suhtes</td><td class="num">kõrgeim</td></tr><tr><td>MKA risk</td><td class="num">suur (vorm on tundmatu)</td></tr></tbody></table></div></div><div class="card"><h3>Tugevused</h3><ul><li>Kõige stiilsem ja kõige vähem mõisa moodi; väga selge üks tervik (MKA põhinõue).</li><li>Katusetasapinnad on tasapinnalised, sarikad ühepikkused.</li><li>Näide 1 (Krøyers Plads) on sama võtte ehitatud tõestus: langev räästas ja hari ühel tellismahul, mis läbis Kopenhaageni siselinnas pärast viit tagasilükatud projekti.</li></ul><h3>Nõrgad kohad</h3><ul><li>Kallim ja riskantsem ehitada: iga ristlõige on eri kõrgusega, vahelaed lõpevad kaldkatuse all, aknad ja seinapaneelid on kõik erimõõdus.</li><li>Pinda on mahu järgi palju (BTA hinnang 1095 m²), kuid kolm täiskorrust on ainult esimesel 4,4 meetril. Ülejäänud ülemised korrused lõpevad kaldlae all ja iga korter tuleb eri kujuga. Ühikute arv (u 12) on siin kõige ebakindlam.</li><li>ET nõuab viil- või kelpkatust ja harja suuna järgimist. Kaldu hari on viilkatus, kuid ebatavaline; MKA seisukoht tuleb enne küsida.</li></ul></div></div></section><section id="v6"><h2>Variant 6. Viilurida <small style="font-weight:400;color:var(--muted)">uus</small></h2><p class="lead">Kuus kitsast otsaviilu jõe poole, läänest itta 3, 3, 3, 2, 2 ja 1 korrust; igal viilul oma rõdu</p><p>Eeskuju on Riverview jõepoolne külg: viis kõrvuti kitsast tellisviilu, igaühe ees üksteise kohal tumeda piirdega rõdud (monteeritavad betoonplaadid puitlaudisega) ja viilu tipus üks kõrge aken. Kaagveres on viile kuus, igaüks 6,0 m lai ja 9,6 m sügav, 45° katusega. Kolm läänepoolset on kolmekorruselised (torni koht), kaks keskmist kahekorruselised, idapoolseim ühekorruseline põlvseinaga.</p><h3>Vaade jõe poolt (tagaväljakult lõunasse; lääs paremal)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="start">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="start">valitsejamaja kõrgus u 9 m</text>
+<line x1="88.00" x2="23.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="88.00" x2="88.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="23.00" x2="23.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="55.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="17.40,17.50 3.80,17.50 3.80,14.10 10.60,8.50 17.40,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="10.60" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="10.60" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="56.00,17.50 50.00,17.50 50.00,12.95 53.00,9.95 56.00,12.95" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="56.30,13.15 53.00,9.95 49.70,13.15" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="52.30" y="10.95" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="56.00,17.50 50.00,17.50 50.00,17.05 56.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="56.00" x2="56.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="53.00" x2="53.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="50.00" x2="50.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="53.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="50.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<text x="53.00" y="9.35" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+7,55</text>
+<text x="53.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 k</text>
+<polygon points="68.00,17.50 62.00,17.50 62.00,10.85 65.00,7.85 68.00,10.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="68.30,11.05 65.00,7.85 61.70,11.05" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="64.30" y="8.85" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="68.00,17.50 62.00,17.50 62.00,17.05 68.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="68.00" x2="68.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="65.00" x2="65.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="62.00" x2="62.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="65.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="65.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="65.45" x2="67.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="62.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="62.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="62.45" x2="64.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="65.00" y="7.25" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+9,65</text>
+<text x="65.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k</text>
+<polygon points="62.00,17.50 56.00,17.50 56.00,10.85 59.00,7.85 62.00,10.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="62.30,11.05 59.00,7.85 55.70,11.05" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="58.30" y="8.85" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="62.00,17.50 56.00,17.50 56.00,17.05 62.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="62.00" x2="62.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="59.00" x2="59.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="56.00" x2="56.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="59.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="59.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="59.45" x2="61.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="56.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="56.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="56.45" x2="58.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="59.00" y="7.25" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+9,65</text>
+<text x="59.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k</text>
+<polygon points="86.00,17.50 80.00,17.50 80.00,7.75 83.00,4.75 86.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="86.30,7.95 83.00,4.75 79.70,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="82.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="86.00,17.50 80.00,17.50 80.00,17.05 86.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="86.00" x2="86.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="83.00" x2="83.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="80.00" x2="80.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="83.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="83.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.45" x2="85.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="83.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.45" x2="85.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="80.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.45" x2="82.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.45" x2="82.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="83.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="83.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<polygon points="80.00,17.50 74.00,17.50 74.00,7.75 77.00,4.75 80.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="80.30,7.95 77.00,4.75 73.70,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="76.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="80.00,17.50 74.00,17.50 74.00,17.05 80.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="80.00" x2="80.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="77.00" x2="77.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="74.00" x2="74.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="77.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="77.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="77.45" x2="79.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="77.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="77.45" x2="79.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="74.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="74.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="74.45" x2="76.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="74.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="74.45" x2="76.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="77.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="77.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<polygon points="74.00,17.50 68.00,17.50 68.00,7.75 71.00,4.75 74.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="74.30,7.95 71.00,4.75 67.70,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="70.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="74.00,17.50 68.00,17.50 68.00,17.05 74.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="74.00" x2="74.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="71.00" x2="71.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="68.00" x2="68.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="71.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="71.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="71.45" x2="73.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="71.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="71.45" x2="73.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="68.60" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="68.60" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="68.45" x2="70.55" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="68.60" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="68.45" x2="70.55" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="71.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="71.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+<rect x="80.80" y="13.95" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="80.80" y="12.90" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="80.80" y="10.85" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="80.80" y="9.80" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="74.80" y="13.95" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="74.80" y="12.90" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="74.80" y="10.85" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="74.80" y="9.80" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="68.80" y="13.95" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="68.80" y="12.90" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="68.80" y="10.85" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="68.80" y="9.80" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="62.80" y="13.95" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="62.80" y="12.90" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/>
+<rect x="56.80" y="13.95" width="4.40" height="0.22" fill="#2a2420"/>
+<rect x="56.80" y="12.90" width="4.40" height="1.05" fill="#2a2420" fill-opacity=".28" stroke="#2a2420" stroke-width="0.1"/></svg></div><h3>Vaade esiväljakult (põhja poole; lääs vasakul)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="end">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="end">valitsejamaja kõrgus u 9 m</text>
+<line x1="3.00" x2="68.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="3.00" x2="3.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="68.00" x2="68.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="35.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="73.60,17.50 87.20,17.50 87.20,14.10 80.40,8.50 73.60,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="80.40" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="80.40" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="35.00,17.50 41.00,17.50 41.00,12.95 38.00,9.95 35.00,12.95" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="34.70,13.15 38.00,9.95 41.30,13.15" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="37.30" y="10.95" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="35.00,17.50 41.00,17.50 41.00,17.05 35.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="35.00" x2="35.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="38.00" x2="38.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="41.00" x2="41.00" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="35.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="38.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="38.00" y="9.35" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+7,55</text>
+<text x="38.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 k</text>
+<polygon points="23.00,17.50 29.00,17.50 29.00,10.85 26.00,7.85 23.00,10.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="22.70,11.05 26.00,7.85 29.30,11.05" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="25.30" y="8.85" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="23.00,17.50 29.00,17.50 29.00,17.05 23.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="23.00" x2="23.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="26.00" x2="26.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="29.00" x2="29.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="23.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="26.00" y="7.25" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+9,65</text>
+<text x="26.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k</text>
+<polygon points="29.00,17.50 35.00,17.50 35.00,10.85 32.00,7.85 29.00,10.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="28.70,11.05 32.00,7.85 35.30,11.05" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="31.30" y="8.85" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="29.00,17.50 35.00,17.50 35.00,17.05 29.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="29.00" x2="29.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="32.00" x2="32.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="35.00" x2="35.00" y1="17.05" y2="10.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="29.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="29.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="32.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="32.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="32.00" y="7.25" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+9,65</text>
+<text x="32.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k</text>
+<polygon points="5.00,17.50 11.00,17.50 11.00,7.75 8.00,4.75 5.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="4.70,7.95 8.00,4.75 11.30,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="7.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="5.00,17.50 11.00,17.50 11.00,17.05 5.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="5.00" x2="5.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="8.00" x2="8.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="11.00" x2="11.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="5.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="8.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="8.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<polygon points="11.00,17.50 17.00,17.50 17.00,7.75 14.00,4.75 11.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="10.70,7.95 14.00,4.75 17.30,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="13.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="11.00,17.50 17.00,17.50 17.00,17.05 11.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="11.00" x2="11.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="14.00" x2="14.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="17.00" x2="17.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="11.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="14.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="14.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<polygon points="17.00,17.50 23.00,17.50 23.00,7.75 20.00,4.75 17.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="16.70,7.95 20.00,4.75 23.30,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="19.30" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="17.00,17.50 23.00,17.50 23.00,17.05 17.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="17.00" x2="17.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="20.00" x2="20.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="23.00" x2="23.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="17.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.95" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.95" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.95" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="20.00" y="4.15" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+12,75</text>
+<text x="20.00" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Katuseplaan hoonestusalal</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 36.0" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<defs><pattern id="h6" width="0.9" height="0.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="0.9" stroke="#2f5d50" stroke-width="0.14"/></pattern><pattern id="s6" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><circle cx="0.5" cy="0.5" r="0.28" fill="#8d887c"/><circle cx="1.25" cy="1.2" r="0.22" fill="#8d887c"/></pattern></defs>
+<rect width="91.0" height="36.0" fill="#fbfaf6"/>
+<rect x="3.00" y="9.00" width="65.00" height="18.00" fill="none" stroke="#5b6672" stroke-width="0.14" stroke-dasharray="0.9 0.6"/>
+<text x="67.40" y="8.30" font-size="1.05" text-anchor="end" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala põhiosa u 65 × 18 m</text>
+<line x1="35.50" y1="34.50" x2="35.50" y2="2.60" stroke="#a1271f" stroke-width="0.12" stroke-dasharray="1.4 0.5 0.3 0.5"/>
+<text x="36.10" y="33.80" font-size="1.0" text-anchor="start" fill="#a1271f" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">ala kesktelg</text>
+<rect x="5.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="5.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="8.00" y1="23.00" x2="8.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="8.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 korterit</text>
+<text x="8.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<rect x="11.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="11.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="14.00" y1="23.00" x2="14.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="14.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 korterit</text>
+<text x="14.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<rect x="17.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="17.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="20.00" y1="23.00" x2="20.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="20.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 korterit</text>
+<text x="20.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<rect x="23.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="23.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="26.00" y1="23.00" x2="26.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="26.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 boksi</text>
+<text x="26.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<rect x="29.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="29.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="32.00" y1="23.00" x2="32.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="32.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 boksi</text>
+<text x="32.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<rect x="35.00" y="10.80" width="6.00" height="2.60" fill="url(#h6)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="35.00" y="13.40" width="6.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="38.00" y1="23.00" x2="38.00" y2="13.40" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="38.00" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">1 boksi</text>
+<text x="38.00" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">6,0 × 9,6 m</text>
+<text x="5.30" y="7.30" font-size="1.0" text-anchor="start" fill="#2f5d50" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">rõdud 2. ja 3. korrusel (loetakse ehitisealuse pinna sisse)</text>
+<text x="56.50" y="16.80" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">idaosa jääb vabaks:</text>
+<text x="56.50" y="18.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">vaade valitsejamajast jõele</text>
+<text x="35.50" y="1.20" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↑ tagaväljaku terrassid · Emajõgi (põhi)</text>
+<text x="17.00" y="35.10" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↓ esiväljak · künnapuu</text>
+<text x="90.00" y="35.10" font-size="1.2" text-anchor="end" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja ↘ u 45 m</text>
+<rect x="71.50" y="2.30" width="5.00" height="0.50" fill="#1d2530" stroke="#1d2530" stroke-width="0.08" />
+<rect x="76.50" y="2.30" width="5.00" height="0.50" fill="#fff" stroke="#1d2530" stroke-width="0.08" />
+<text x="71.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">0</text>
+<text x="76.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">5</text>
+<text x="81.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">10</text>
+<text x="82.50" y="2.80" font-size="1.0" text-anchor="start" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">m</text>
+<path d="M88.50 2.50 l-1 3.2 l1 -0.7 l1 0.7 z" fill="#1d2530"/>
+<text x="88.50" y="2.00" font-size="1.3" text-anchor="middle" fill="#1d2530" font-weight="700" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">N</text>
+<rect x="5.80" y="11.20" width="4.40" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14"/>
+<rect x="11.80" y="11.20" width="4.40" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14"/>
+<rect x="17.80" y="11.20" width="4.40" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14"/>
+<rect x="23.80" y="11.20" width="4.40" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14"/>
+<rect x="29.80" y="11.20" width="4.40" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14"/></svg></div><div class="grid"><div class="card"><h3>Näitajad</h3><div class="tw"><table><thead><tr><th>Näitaja</th><th class="num">Väärtus</th></tr></thead><tbody><tr><td>Ehitisealune pind</td><td class="num">394,0 m² (maja 345,6 + rõdud 48,4)</td></tr><tr><td>Gabariit</td><td class="num">36,0 × 11,8 m</td></tr><tr><td>Kolmekorruseline osa</td><td class="num">43,9 %</td></tr><tr><td>Harja kõrgused läänest itta</td><td class="num">+12,75 / +12,75 / +12,75 / +9,65 / +9,65 / +7,55</td></tr><tr><td>BTA (hinnang)</td><td class="num">987 m²</td></tr><tr><td>Netopind (hinnang)</td><td class="num">749 m²</td></tr><tr><td>Ühikuid</td><td class="num">u 10 (7 korterit, 3 boksi)</td></tr><tr><td>Keskmine ühik</td><td class="num">u 75 m²</td></tr><tr><td>Rõdu- ja lodžapind kokku</td><td class="num">77,4 m²</td></tr><tr><td>Väliskest / BTA</td><td class="num">1,37</td></tr><tr><td>Ehituskulu teiste suhtes</td><td class="num">keskmine</td></tr><tr><td>MKA risk</td><td class="num">keskmine</td></tr></tbody></table></div></div><div class="card"><h3>Tugevused</h3><ul><li>Iga ühik on läbi maja ja 6 m lai: elutuba ja sissepääs lõunas, rõdu või terrass jõe poole. Ühegi korteri ainus külg ei ole põhi.</li><li>Kolmes kõrges viilus on seitse korterit ühe trepikoja ja liftiga (kaks korrusel, üks katuse all); kolm madalat viilu on oma uksega boksid.</li><li>Viilud loevad jõe poolt selgelt langeva reana, nagu Teie joonisel, ja kitsas samm ei meenuta ei mõisa ega tavalist ridaelamut.</li><li>6 m sille puitsarikatega on odav; kõik kuus viilu on sama laiuse ja sama katusekaldega.</li></ul><h3>Nõrgad kohad</h3><ul><li>Viilude vahel on viis sisemist neelu. Iga neel on plekkrenn, kuhu koguneb lumi ja lehed; see on selle variandi peamine hooldus- ja lekkekoht. Riverview's on sama lahendus, kuid Gdański talv on pehmem.</li><li>Rõdud loetakse ehitisealuse pinna sisse (määrus nr 57 § 19 lg 5). Viis rõdurida võtavad 48,4 m² ehk maja ise saab olla ainult 345,6 m².</li><li>Rõdud on põhjaküljel ja suurema osa päevast varjus. Päikest saavad ainult lõunapoolsed maapealsed terrassid.</li><li>Kuus viilu võib MKA silmis lugeda kuue majana. Ühe terviku peab tegema üks tellis, üks räästa- ja soklijoon ning ühesugused avad.</li></ul></div></div></section><section id="v7"><h2>Variant 7. Ait ja langev tiib <small style="font-weight:400;color:var(--muted)">uus</small></h2><p class="lead">Torni kohal lai otsaviiluga maja jõe poole; selle küljes tiib, mille hari ja räästas langevad itta. Lodžad on mahu sees</p><p>Eeskuju on Krøyers Plads: tellisest maht, mille otsaviil on vee poole, räästas ja hari langevad ühes suunas ning katus ja sein on samast materjalist. Kaagveres seisab torni kohal 11,6 × 13 m kolmekorruseline otsaviiluga maja («ait»), viil jõe ja esiväljaku poole. Selle küljes on 24 m pikkune ja 9,6 m sügav tiib, mille räästas langeb +7,65 m pealt +4,55 m peale. See ühendab variandi 3 (kõrge maht ja rida) ja variandi 4 (langev hari).</p><h3>Vaade jõe poolt (tagaväljakult lõunasse; lääs paremal)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="start">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="0.40" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="start">valitsejamaja kõrgus u 9 m</text>
+<line x1="88.00" x2="23.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="88.00" x2="88.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="23.00" x2="23.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="55.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="17.40,17.50 3.80,17.50 3.80,14.10 10.60,8.50 17.40,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="10.60" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="10.60" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="74.40,17.50 50.40,17.50 50.40,12.95 74.40,9.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="74.70,9.85 50.10,12.95 50.10,9.20 74.70,6.10" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="74.40,17.50 50.40,17.50 50.40,17.05 74.40,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="74.40" x2="74.40" y1="17.05" y2="9.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="71.40" x2="71.40" y1="17.05" y2="10.24" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="68.40" x2="68.40" y1="17.05" y2="10.62" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="65.40" x2="65.40" y1="17.05" y2="11.01" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="62.40" x2="62.40" y1="17.05" y2="11.40" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="59.40" x2="59.40" y1="17.05" y2="11.79" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="56.40" x2="56.40" y1="17.05" y2="12.17" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="53.40" x2="53.40" y1="17.05" y2="12.56" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="50.40" x2="50.40" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="72.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="72.00" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="71.85" x2="73.95" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="72.50" y="7.97" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="69.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="69.00" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="68.85" x2="70.95" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="69.50" y="8.36" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="66.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="66.00" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="65.85" x2="67.95" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="66.50" y="8.74" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="63.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="63.00" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="62.85" x2="64.95" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="63.50" y="9.13" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="60.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="60.50" y="9.52" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="57.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="57.50" y="9.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="54.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="54.50" y="10.29" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="51.00" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="51.50" y="10.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="70.90" y="5.50" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+11,40</text>
+<text x="53.90" y="8.30" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,30</text>
+<text x="62.40" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k → 1 k + katusekorrus</text>
+<polygon points="86.00,17.50 74.40,17.50 74.40,7.75 80.20,3.69 86.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="86.30,7.95 80.20,3.69 74.10,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="79.50" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="86.00,17.50 74.40,17.50 74.40,17.05 86.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="86.00" x2="86.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="83.10" x2="83.10" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="80.20" x2="80.20" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="77.30" x2="77.30" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="74.40" x2="74.40" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="83.65" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="83.65" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.50" x2="85.60" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="83.65" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="83.50" x2="85.60" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.75" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="80.75" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.60" x2="82.70" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="80.75" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="80.60" x2="82.70" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="77.85" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="77.85" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="77.70" x2="79.80" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="77.85" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="77.70" x2="79.80" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="74.95" y="14.70" width="1.8" height="2.25" fill="#3a4450"/>
+<rect x="74.95" y="11.60" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="74.80" x2="76.90" y1="12.90" y2="12.90" stroke="#fbfaf6" stroke-width="0.22"/>
+<rect x="74.95" y="8.50" width="1.8" height="2.25" fill="#3a4450"/>
+<line x1="74.80" x2="76.90" y1="9.80" y2="9.80" stroke="#fbfaf6" stroke-width="0.22"/>
+<text x="80.20" y="3.09" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,81</text>
+<text x="80.20" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k + katusekorrus</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+<rect x="77.70" y="11.45" width="5.00" height="2.5" fill="#2a2420"/>
+<rect x="77.70" y="12.95" width="5.00" height="1.0" fill="none" stroke="#e8d9b8" stroke-width="0.1"/>
+<rect x="77.70" y="8.35" width="5.00" height="2.5" fill="#2a2420"/>
+<rect x="77.70" y="9.85" width="5.00" height="1.0" fill="none" stroke="#e8d9b8" stroke-width="0.1"/>
+<rect x="69.60" y="11.45" width="3.60" height="2.5" fill="#2a2420"/>
+<rect x="69.60" y="12.95" width="3.60" height="1.0" fill="none" stroke="#e8d9b8" stroke-width="0.1"/>
+<rect x="63.60" y="11.45" width="3.60" height="2.5" fill="#2a2420"/>
+<rect x="63.60" y="12.95" width="3.60" height="1.0" fill="none" stroke="#e8d9b8" stroke-width="0.1"/></svg></div><h3>Vaade esiväljakult (põhja poole; lääs vasakul)</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 23.3" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<rect width="91.0" height="23.3" fill="#fbfaf6"/>
+<line x1="0" x2="91.0" y1="3.50" y2="3.50" stroke="#a1271f" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="3.15" font-size="1.05" fill="#a1271f" text-anchor="end">ÜP: hari kuni 14 m</text>
+<line x1="0" x2="91.0" y1="8.50" y2="8.50" stroke="#5b6672" stroke-width="0.08" stroke-dasharray="0.8 0.5"/>
+<text x="90.60" y="8.15" font-size="1.05" fill="#5b6672" text-anchor="end">valitsejamaja kõrgus u 9 m</text>
+<line x1="3.00" x2="68.00" y1="21.20" y2="21.20" stroke="#5b6672" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="3.00" x2="3.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<line x1="68.00" x2="68.00" y1="20.70" y2="21.70" stroke="#5b6672" stroke-width="0.1"/>
+<text x="35.50" y="22.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala u 65 m (ET eskiisjoonis)</text>
+<polygon points="73.60,17.50 87.20,17.50 87.20,14.10 80.40,8.50 73.60,14.10" fill="#d9dcd8" stroke="#1d2530" stroke-width="0.08" stroke-linejoin="round" stroke-dasharray="0.5 0.35"/>
+<text x="80.40" y="19.00" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja</text>
+<text x="80.40" y="20.40" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">u 35 m lõuna pool</text>
+<line x1="0" x2="91.0" y1="17.50" y2="17.50" stroke="#1d2530" stroke-width="0.18"/>
+<polygon points="16.60,17.50 40.60,17.50 40.60,12.95 16.60,9.85" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="16.30,9.85 40.90,12.95 40.90,9.20 16.30,6.10" fill="#9c4a36" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polygon points="16.60,17.50 40.60,17.50 40.60,17.05 16.60,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="16.60" x2="16.60" y1="17.05" y2="9.85" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="19.60" x2="19.60" y1="17.05" y2="10.24" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="22.60" x2="22.60" y1="17.05" y2="10.62" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="25.60" x2="25.60" y1="17.05" y2="11.01" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="28.60" x2="28.60" y1="17.05" y2="11.40" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="31.60" x2="31.60" y1="17.05" y2="11.79" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="34.60" x2="34.60" y1="17.05" y2="12.17" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="37.60" x2="37.60" y1="17.05" y2="12.56" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="40.60" x2="40.60" y1="17.05" y2="12.95" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="17.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.55" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="17.70" y="7.97" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="20.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.55" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="20.70" y="8.36" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="23.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.55" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="23.70" y="8.74" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="26.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.55" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="26.70" y="9.13" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="29.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="29.70" y="9.52" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="32.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="32.70" y="9.91" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="35.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="35.70" y="10.29" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<rect x="38.55" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="38.70" y="10.68" width="0.8" height="1.0" fill="#3a4450" opacity=".9"/>
+<text x="20.10" y="5.50" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+11,40</text>
+<text x="37.10" y="8.30" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+8,30</text>
+<text x="28.60" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">2 k → 1 k + katusekorrus</text>
+<polygon points="5.00,17.50 16.60,17.50 16.60,7.75 10.80,3.69 5.00,7.75" fill="#c07a62" stroke="#1d2530" stroke-width="0.12" stroke-linejoin="round" />
+<polyline points="4.70,7.95 10.80,3.69 16.90,7.95" fill="none" stroke="#9c4a36" stroke-width="0.55" stroke-linejoin="round"/>
+<rect x="10.10" y="5.75" width="1.4" height="1.5" fill="#3a4450"/>
+<polygon points="5.00,17.50 16.60,17.50 16.60,17.05 5.00,17.05" fill="#a9a498" stroke="#1d2530" stroke-width="0.06" stroke-linejoin="round" />
+<line x1="5.00" x2="5.00" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="7.90" x2="7.90" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="10.80" x2="10.80" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="13.70" x2="13.70" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<line x1="16.60" x2="16.60" y1="17.05" y2="7.75" stroke="#1d2530" stroke-width="0.09" opacity=".55"/>
+<rect x="5.90" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.90" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="5.90" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.80" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.80" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="8.80" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.70" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.70" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="11.70" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.60" y="14.55" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.60" y="11.45" width="1.1" height="1.6" fill="#3a4450"/>
+<rect x="14.60" y="8.35" width="1.1" height="1.6" fill="#3a4450"/>
+<text x="10.80" y="3.09" font-size="1.2" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">+13,81</text>
+<text x="10.80" y="19.00" font-size="1.05" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">3 k + katusekorrus</text>
+<text x="4.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">LÄÄS</text>
+<text x="87.00" y="1.60" font-size="1.1" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">IDA</text>
+</svg></div><h3>Katuseplaan hoonestusalal</h3><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.0 36.0" style="width:100%;min-width:520px;height:auto" font-family="IBM Plex Sans,Arial,sans-serif">
+<defs><pattern id="h7" width="0.9" height="0.9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="0.9" stroke="#2f5d50" stroke-width="0.14"/></pattern><pattern id="s7" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><circle cx="0.5" cy="0.5" r="0.28" fill="#8d887c"/><circle cx="1.25" cy="1.2" r="0.22" fill="#8d887c"/></pattern></defs>
+<rect width="91.0" height="36.0" fill="#fbfaf6"/>
+<rect x="3.00" y="9.00" width="65.00" height="18.00" fill="none" stroke="#5b6672" stroke-width="0.14" stroke-dasharray="0.9 0.6"/>
+<text x="67.40" y="8.30" font-size="1.05" text-anchor="end" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">hoonestusala põhiosa u 65 × 18 m</text>
+<line x1="35.50" y1="34.50" x2="35.50" y2="2.60" stroke="#a1271f" stroke-width="0.12" stroke-dasharray="1.4 0.5 0.3 0.5"/>
+<text x="36.10" y="33.80" font-size="1.0" text-anchor="start" fill="#a1271f" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">ala kesktelg</text>
+<rect x="5.00" y="7.40" width="11.60" height="2.60" fill="url(#h7)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="5.00" y="10.00" width="11.60" height="13.00" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="10.80" y1="23.00" x2="10.80" y2="10.00" stroke="#fbfaf6" stroke-width="0.3" />
+<text x="10.80" y="24.50" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">7 korterit</text>
+<text x="10.80" y="25.90" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">11,6 × 13,0 m</text>
+<rect x="16.60" y="9.40" width="24.00" height="2.60" fill="url(#h7)" stroke="#2f5d50" stroke-width="0.08" />
+<rect x="16.60" y="12.00" width="24.00" height="9.60" fill="#b06a58" stroke="#1d2530" stroke-width="0.16" />
+<line x1="16.60" y1="16.80" x2="40.60" y2="16.80" stroke="#fbfaf6" stroke-width="0.3" />
+<line x1="22.60" y1="21.60" x2="22.60" y2="12.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="28.60" y1="21.60" x2="28.60" y2="12.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<line x1="34.60" y1="21.60" x2="34.60" y2="12.00" stroke="#1d2530" stroke-width="0.1" stroke-dasharray="0.5 0.4"/>
+<text x="28.60" y="23.10" font-size="1.1" text-anchor="middle" fill="#1d2530" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">4 boksi</text>
+<text x="28.60" y="24.50" font-size="1.0" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">24,0 × 9,6 m</text>
+<text x="5.30" y="6.10" font-size="1.0" text-anchor="start" fill="#2f5d50" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">lodžad mahu sees (katkendjoon), maapinnal terrassid</text>
+<text x="56.30" y="16.80" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">idaosa jääb vabaks:</text>
+<text x="56.30" y="18.40" font-size="1.05" text-anchor="middle" fill="#5b6672" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">vaade valitsejamajast jõele</text>
+<text x="35.50" y="1.20" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↑ tagaväljaku terrassid · Emajõgi (põhi)</text>
+<text x="17.00" y="35.10" font-size="1.2" text-anchor="middle" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">↓ esiväljak · künnapuu</text>
+<text x="90.00" y="35.10" font-size="1.2" text-anchor="end" fill="#5b6672" font-weight="600" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">valitsejamaja ↘ u 45 m</text>
+<rect x="71.50" y="2.30" width="5.00" height="0.50" fill="#1d2530" stroke="#1d2530" stroke-width="0.08" />
+<rect x="76.50" y="2.30" width="5.00" height="0.50" fill="#fff" stroke="#1d2530" stroke-width="0.08" />
+<text x="71.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">0</text>
+<text x="76.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">5</text>
+<text x="81.50" y="4.10" font-size="1.0" text-anchor="middle" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">10</text>
+<text x="82.50" y="2.80" font-size="1.0" text-anchor="start" fill="#1d2530" font-weight="400" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">m</text>
+<path d="M88.50 2.50 l-1 3.2 l1 -0.7 l1 0.7 z" fill="#1d2530"/>
+<text x="88.50" y="2.00" font-size="1.3" text-anchor="middle" fill="#1d2530" font-weight="700" paint-order="stroke" stroke="#fbfaf6" stroke-width="0.45" stroke-linejoin="round">N</text>
+<rect x="8.30" y="10.00" width="5.00" height="2.20" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14" stroke-dasharray="0.4 0.3"/>
+<rect x="17.80" y="12.00" width="3.60" height="2.00" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14" stroke-dasharray="0.4 0.3"/>
+<rect x="23.80" y="12.00" width="3.60" height="2.00" fill="#d8c9a6" stroke="#1d2530" stroke-width="0.14" stroke-dasharray="0.4 0.3"/></svg></div><div class="grid"><div class="card"><h3>Näitajad</h3><div class="tw"><table><thead><tr><th>Näitaja</th><th class="num">Väärtus</th></tr></thead><tbody><tr><td>Ehitisealune pind</td><td class="num">381,2 m²</td></tr><tr><td>Gabariit</td><td class="num">35,6 × 13,0 m</td></tr><tr><td>Kolmekorruseline osa</td><td class="num">39,6 %</td></tr><tr><td>Harja kõrgused läänest itta</td><td class="num">+13,81 / +11,40 → +8,30</td></tr><tr><td>BTA (hinnang)</td><td class="num">1063 m²</td></tr><tr><td>Netopind (hinnang)</td><td class="num">822 m²</td></tr><tr><td>Ühikuid</td><td class="num">u 11 (7 korterit, 4 boksi)</td></tr><tr><td>Keskmine ühik</td><td class="num">u 75 m²</td></tr><tr><td>Rõdu- ja lodžapind kokku</td><td class="num">36,4 m²</td></tr><tr><td>Väliskest / BTA</td><td class="num">1,23</td></tr><tr><td>Ehituskulu teiste suhtes</td><td class="num">keskmine kuni kõrge</td></tr><tr><td>MKA risk</td><td class="num">väike kuni keskmine</td></tr></tbody></table></div></div><div class="card"><h3>Tugevused</h3><ul><li>Lodžad on lõigatud mahu sisse, nagu Krøyers Pladsil, nii et need ei suurenda ehitisealust pinda ja maja ise saab olla 381,2 m².</li><li>11 ühikut, rohkem kui variantides 3 ja 6: aidas seitse korterit ühe trepikoja ja liftiga, tiivas neli läbi maja boksi.</li><li>Ainult üks sisenurk ja mitte ühtegi neelu; langev räästas on ainult tiival, kus on kõige rohkem kaks korrust.</li><li>Selge peamaht ja selgelt alluv tiib: loeb ühe majana, mitte reana.</li></ul><h3>Nõrgad kohad</h3><ul><li>Langeva räästaga tiivas on iga boks eri kõrgusega: seinad, aknad ja trepid on erimõõdus (sama puudus mis variandil 4, kuid kahel korrusel kolme asemel).</li><li>Aida viil on 11,6 m lai ja hari +13,81 m: ÜP 14 m piirini jääb 0,19 m. Paksem katus või kõrgem sokkel viib üle piiri.</li><li>Sissepoole lõigatud lodža on põhjaküljel veel varjulisem kui konsoolrõdu ja võtab korterilt 7–11 m² sisepinda.</li><li>Kahel idapoolsel boksil ei ole ülemise korruse lodžat, sest räästas on seal liiga madal; neil on ainult maapealne terrass.</li><li>Krøyers Pladsil on katus ja sein samast tellisest. Kaagveres tähendaks see tellisplaati katusel, mis on kallim kui savikivi; ET lubab mõlemat, hinda ei ole küsitud <span class="kt">[KONTROLLIMATA]</span>.</li></ul></div></div></section><section><h2>Mahumudel</h2><div class="bar"><div style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" id="c-3" aria-pressed="false">3. Torn ja rida</button><button type="button" id="c-4" aria-pressed="false">4. Langev hari</button><button type="button" id="c-6" aria-pressed="true">6. Viilurida</button><button type="button" id="c-7" aria-pressed="false">7. Ait ja langev tiib</button></div><div style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" id="v-iso" aria-pressed="true">Ülevaade</button><button type="button" id="v-north" aria-pressed="false">Jõe poolt</button><button type="button" id="v-south" aria-pressed="false">Esiväljakult</button></div></div><div id="stage" style="position:relative;height:520px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)"><div id="labels" style="position:absolute;inset:0;pointer-events:none"></div><p id="fallback" style="position:absolute;inset:0;margin:auto;height:3em;text-align:center;color:var(--muted);display:none">3D-mudelit ei saanud laadida. Kõrgused on vaadetel ja tabelis.</p></div><small>Hiirega saab pöörata ja suumida. Katkendjoon on hoonestusala põhiosa (u 65 × 18 m), hall maja kagus on valitsejamaja <span class="kt">[KONTROLLIMATA]</span>. Tumedad pinnad jõepoolsel küljel on rõdud ja lodžad.</small></section><section><h2>Võrdlus ja soovitus</h2><div class="tw"><table><thead><tr><th></th><th class="num">Ehitisealune</th><th class="num">sh rõdud</th><th class="num">3 k osa</th><th class="num">Kõrgeim hari</th><th class="num">BTA</th><th class="num">Ühikuid</th><th class="num">Keskm. ühik</th><th class="num">Rõdu/lodža</th><th>Kulu</th><th>MKA risk</th></tr></thead><tbody><tr><td><a href="#v3">3. Torn ja rida</a></td><td class="num">394,0</td><td class="num">0,0</td><td class="num">34,9 %</td><td class="num">+13,60</td><td class="num">1045</td><td class="num">u 10</td><td class="num">u 82</td><td class="num">–</td><td>madal kuni keskmine</td><td>väike kuni keskmine</td></tr><tr><td><a href="#v4">4. Langev hari</a></td><td class="num">399,0</td><td class="num">0,0</td><td class="num">11,5 %</td><td class="num">+13,43</td><td class="num">1095</td><td class="num">u 12</td><td class="num">u 66</td><td class="num">–</td><td>kõrgeim</td><td>suur (vorm on tundmatu)</td></tr><tr><td><a href="#v6">6. Viilurida</a></td><td class="num">394,0</td><td class="num">48,4</td><td class="num">43,9 %</td><td class="num">+12,75</td><td class="num">987</td><td class="num">u 10</td><td class="num">u 75</td><td class="num">77,4</td><td>keskmine</td><td>keskmine</td></tr><tr><td><a href="#v7">7. Ait ja langev tiib</a></td><td class="num">381,2</td><td class="num">0,0</td><td class="num">39,6 %</td><td class="num">+13,81</td><td class="num">1063</td><td class="num">u 11</td><td class="num">u 75</td><td class="num">36,4</td><td>keskmine kuni kõrge</td><td>väike kuni keskmine</td></tr></tbody></table></div><p><b>Soovitan edasi minna variandiga 7 ja hoida varianti 6 teisena.</b> Variant 7 annab 11 ühikut kindlamalt kui variant 4 oma hinnangulise 12-ga, ei kaota rõdude tõttu maja pinda, loeb ühe majana ja selles ei ole neelusid. Selle hind on langeva räästaga tiib, mis on kallim kui sirge, ja harja 0,19 m varu 14 m piirini. Variant 6 on jõe poolt kõige ilmekam ja kõige odavama katusega, kuid viis neelu on Eesti talves püsiv hoolduskoht ja rõdud võtavad majalt 48 m².</p><p>Variandid 3 ja 4 jäävad kehtima, kuid neile ei ole rõdusid joonistatud. Kui variandile 3 lisada samasugused konsoolrõdud, tuleb maja 394 m² pealt umbes 350 m² peale lühendada; mahu sisse lõigatud lodžadega pind ei muutu. Variant 7 on sisuliselt variandi 3 ja 4 ühendus: kui see sobib, ei ole kolme eraldi edasi vaja arendada.</p><p>Ühikute arv ja pinnad on hinnang mahust, mitte korruseplaanist. Variantides 3 ja 4 on arvestatud nagu eelmisel lehel; 6 ja 7 puhul on lodžade pind BTA-st maha võetud.</p></section><section><h2>Lahtised küsimused</h2><ul><li>Kehtiv ET versioon ja MKA 11.12.2026 kiri on endiselt üles laadimata; 400 m² ja 14 m piir on Teie tekstist.</li><li>Keldrimüüride uuring (ET p 5.1.5): mõlemas uues variandis seisab kõrge osa lääneotsas vanimate müüride kohal. <span class="kt">[KONTROLLIMATA]</span></li><li>Tellisfassaad kogu majal: mõlemad eeskujud on tellisest; hinda ei ole küsitud. <span class="kt">[KONTROLLIMATA]</span></li><li>Lift, tuleohutus (üks trepikoda seitsmele korterile), insolatsioon ja parkimisnorm on kontrollimata. <span class="kt">[KONTROLLIMATA]</span></li><li>Hoonestusala mõõdud ja torni täpne koht tuleb võtta DGN-failist. <span class="kt">[KONTROLLIMATA]</span></li></ul></section></main><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script><script>const DATA={"zone": [65.0, 18.0], "vm": {"x0": 70.6, "x1": 84.2, "y0": -56.0, "y1": -37.0, "h": 9.0}, "socle": 0.45, "fh": 3.1, "variants": [{"key": "3", "name": "Torn ja rida", "plinth": false, "brick": false, "balc": [], "logg": [], "vols": [{"x0": 2, "x1": 13, "y0": 3, "y1": 15.5, "e0": 9.75, "e1": 9.75, "r0": 13.601141460153404, "r1": 13.601141460153404, "dir": "y", "hip": true, "st": 3}, {"x0": 13, "x1": 28, "y0": 4.5, "y1": 14, "e0": 6.65, "e1": 6.65, "r0": 10.63572324809208, "r1": 10.63572324809208, "dir": "x", "hip": false, "st": 2}, {"x0": 28, "x1": 40, "y0": 4.5, "y1": 14, "e0": 4.550000000000001, "e1": 4.550000000000001, "r0": 8.53572324809208, "r1": 8.53572324809208, "dir": "x", "hip": false, "st": 1}]}, {"key": "4", "name": "Langev hari", "plinth": false, "brick": false, "balc": [], "logg": [], "vols": [{"x0": 2, "x1": 40, "y0": 3.75, "y1": 14.25, "e0": 9.75, "e1": 4.550000000000001, "r0": 13.426089575600976, "r1": 8.226089575600977, "dir": "x", "hip": false, "st": 3}]}, {"key": "6", "name": "Viilurida", "plinth": false, "brick": true, "balc": [{"x0": 2.8, "x1": 7.2, "y0": 13.6, "y1": 15.8, "levels": [1, 2]}, {"x0": 8.8, "x1": 13.2, "y0": 13.6, "y1": 15.8, "levels": [1, 2]}, {"x0": 14.8, "x1": 19.2, "y0": 13.6, "y1": 15.8, "levels": [1, 2]}, {"x0": 20.8, "x1": 25.2, "y0": 13.6, "y1": 15.8, "levels": [1]}, {"x0": 26.8, "x1": 31.2, "y0": 13.6, "y1": 15.8, "levels": [1]}], "logg": [], "vols": [{"x0": 2.0, "x1": 8.0, "y0": 4.0, "y1": 13.6, "e0": 9.75, "e1": 9.75, "r0": 12.75, "r1": 12.75, "dir": "y", "hip": false, "st": 3}, {"x0": 8.0, "x1": 14.0, "y0": 4.0, "y1": 13.6, "e0": 9.75, "e1": 9.75, "r0": 12.75, "r1": 12.75, "dir": "y", "hip": false, "st": 3}, {"x0": 14.0, "x1": 20.0, "y0": 4.0, "y1": 13.6, "e0": 9.75, "e1": 9.75, "r0": 12.75, "r1": 12.75, "dir": "y", "hip": false, "st": 3}, {"x0": 20.0, "x1": 26.0, "y0": 4.0, "y1": 13.6, "e0": 6.65, "e1": 6.65, "r0": 9.65, "r1": 9.65, "dir": "y", "hip": false, "st": 2}, {"x0": 26.0, "x1": 32.0, "y0": 4.0, "y1": 13.6, "e0": 6.65, "e1": 6.65, "r0": 9.65, "r1": 9.65, "dir": "y", "hip": false, "st": 2}, {"x0": 32.0, "x1": 38.0, "y0": 4.0, "y1": 13.6, "e0": 4.550000000000001, "e1": 4.550000000000001, "r0": 7.550000000000001, "r1": 7.550000000000001, "dir": "y", "hip": false, "st": 1}]}, {"key": "7", "name": "Ait ja langev tiib", "plinth": false, "brick": true, "balc": [], "logg": [{"x0": 5.3, "x1": 10.3, "y": 17, "d": 2.2, "levels": [1, 2]}, {"x0": 14.8, "x1": 18.4, "y": 15, "d": 2.0, "levels": [1]}, {"x0": 20.8, "x1": 24.4, "y": 15, "d": 2.0, "levels": [1]}], "vols": [{"x0": 2, "x1": 13.6, "y0": 4, "y1": 17, "e0": 9.75, "e1": 9.75, "r0": 13.811203721616316, "r1": 13.811203721616316, "dir": "y", "hip": false, "st": 3}, {"x0": 13.6, "x1": 37.6, "y0": 5.4, "y1": 15, "e0": 7.65, "e1": 4.550000000000001, "r0": 11.400171007232244, "r1": 8.300171007232244, "dir": "x", "hip": false, "st": 2}]}]};</script><script>(function () {
+  const stage = document.getElementById('stage'), labelsEl = document.getElementById('labels');
+  if (!window.THREE || !THREE.OrbitControls) { document.getElementById('fallback').style.display = 'block'; return; }
+  const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  stage.insertBefore(renderer.domElement, labelsEl);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(30, 2, 1, 2000);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.maxPolarAngle = Math.PI / 2 - 0.02;
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x8d958c, 0.62));
+  const sun = new THREE.DirectionalLight(0xffffff, 0.5); sun.position.set(-60, 120, 140); scene.add(sun);
+  const fill = new THREE.DirectionalLight(0xffffff, 0.48); fill.position.set(90, 70, -140); scene.add(fill);
+  const M = {
+    wall: new THREE.MeshLambertMaterial({ color: 0xe9dfcf, side: THREE.DoubleSide }),
+    roof: new THREE.MeshLambertMaterial({ color: 0x9c4a36, side: THREE.DoubleSide, flatShading: true }),
+    grey: new THREE.MeshLambertMaterial({ color: 0xbfc3bf, side: THREE.DoubleSide }),
+    greyRoof: new THREE.MeshLambertMaterial({ color: 0x8f9490, side: THREE.DoubleSide, flatShading: true }),
+    stone: new THREE.MeshLambertMaterial({ color: 0xa9a498 }),
+    ground: new THREE.MeshLambertMaterial({ color: 0x9fae93 }),
+    edge: new THREE.LineBasicMaterial({ color: 0x2a323d }),
+    floor: new THREE.LineBasicMaterial({ color: 0x8a8578 }),
+    zone: new THREE.LineDashedMaterial({ color: 0x55606c, dashSize: 2, gapSize: 1.2 })
+  };
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), M.ground);
+  ground.rotation.x = -Math.PI / 2; ground.position.y = -0.02; scene.add(ground);
+  const state = { key: '6', view: 'iso' };
+  M.brick = new THREE.MeshLambertMaterial({ color: 0xb9705a, side: THREE.DoubleSide });
+  M.dark = new THREE.MeshLambertMaterial({ color: 0x2a2420, side: THREE.DoubleSide });
+  M.deck = new THREE.MeshLambertMaterial({ color: 0xd8c9a6 });
+  let grp = null, labels = [];
+  const fmt = (v) => v.toFixed(2).replace('.', ',');
+  const P = (x, y, h) => new THREE.Vector3(x, h, -y);          // x ida, y põhi, h kõrgus
+
+  function line(pts, mat, dashed) {
+    const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), mat);
+    if (dashed) l.computeLineDistances(); return l;
+  }
+  function mesh(tris, mat) {
+    const a = []; tris.forEach(p => a.push(p.x, p.y, p.z));
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(a, 3));
+    g.computeVertexNormals(); return new THREE.Mesh(g, mat);
+  }
+  function addLabel(text, pos, cls) {
+    const el = document.createElement('div'); el.textContent = text;
+    el.style.cssText = 'position:absolute;transform:translate(-50%,-100%);white-space:nowrap;padding:1px 6px;border-radius:4px;' +
+      'background:var(--surface);border:1px solid var(--line);color:var(--ink);font-family:var(--f-mono);font-size:11px;' + (cls || '');
+    labelsEl.appendChild(el); labels.push({ el: el, pos: pos });
+  }
+  // üldine maht: u piki harja, v risti harjaga
+  function volume(G, o, mats) {
+    const dx = o.dir === 'x';
+    const u0 = dx ? o.x0 : o.y0, u1 = dx ? o.x1 : o.y1, v0 = dx ? o.y0 : o.x0, v1 = dx ? o.y1 : o.x1, vm = (v0 + v1) / 2;
+    const Q = (u, v, h) => dx ? P(u, v, h) : P(v, u, h);
+    const run = (v1 - v0) / 2;
+    let ua = o.hip ? u0 + run : u0, ub = o.hip ? u1 - run : u1;
+    if (ua > ub) ua = ub = (u0 + u1) / 2;
+    const B = [Q(u0, v0, 0), Q(u1, v0, 0), Q(u1, v1, 0), Q(u0, v1, 0)];
+    const E = [Q(u0, v0, o.e0), Q(u1, v0, o.e1), Q(u1, v1, o.e1), Q(u0, v1, o.e0)];
+    const R0 = Q(ua, vm, o.r0), R1 = Q(ub, vm, o.r1);
+    const w = [], r = [];
+    [[0, 1], [1, 2], [2, 3], [3, 0]].forEach(s => { w.push(B[s[0]], B[s[1]], E[s[1]], B[s[0]], E[s[1]], E[s[0]]); });
+    (o.hip ? r : w).push(E[3], E[0], R0, E[1], E[2], R1);
+    r.push(E[0], E[1], R1, E[0], R1, R0, E[2], E[3], R0, E[2], R0, R1);
+    G.add(mesh(w, mats[0])); G.add(mesh(r, mats[1]));
+    G.add(line([B[0], B[1], B[2], B[3], B[0]], M.edge)); G.add(line([E[0], E[1], E[2], E[3], E[0]], M.edge));
+    for (let i = 0; i < 4; i++) G.add(line([B[i], E[i]], M.edge));
+    G.add(line([R0, R1], M.edge)); G.add(line([E[0], R0, E[3]], M.edge)); G.add(line([E[1], R1, E[2]], M.edge));
+    if (o.st) for (let k = 0; k <= o.st; k++) {
+      const L = DATA.socle + k * DATA.fh; if (L > o.e0 + 1e-6) break;
+      const ux = L <= o.e1 + 1e-6 ? u1 : u0 + (o.e0 - L) / (o.e0 - o.e1) * (u1 - u0);
+      G.add(line([Q(ux, v0, L), Q(u0, v0, L), Q(u0, v1, L), Q(ux, v1, L)].concat(ux === u1 ? [Q(ux, v0, L)] : []), M.floor));
+    }
+    return { R0: R0, R1: R1 };
+  }
+  function build() {
+    if (grp) scene.remove(grp);
+    labels.forEach(l => l.el.remove()); labels = [];
+    grp = new THREE.Group(); scene.add(grp);
+    const Z = DATA.zone, vm = DATA.vm;
+    grp.add(line([P(0, 0, .05), P(Z[0], 0, .05), P(Z[0], Z[1], .05), P(0, Z[1], .05), P(0, 0, .05)], M.zone, true));
+    volume(grp, { x0: vm.x0, x1: vm.x1, y0: vm.y0, y1: vm.y1, e0: 3.4, e1: 3.4, r0: vm.h, r1: vm.h, dir: 'y', hip: true }, [M.grey, M.greyRoof]);
+    addLabel('valitsejamaja, u 9 m', P((vm.x0 + vm.x1) / 2, (vm.y0 + vm.y1) / 2, vm.h + 1));
+    const v = DATA.variants.filter(a => a.key === state.key)[0];
+    if (v.plinth) {
+      const x0 = Math.min.apply(null, v.vols.map(a => a.x0)), b = new THREE.Mesh(new THREE.BoxGeometry(Z[0] - 1 - x0, 0.9, 16), M.stone);
+      b.position.copy(P((x0 + Z[0] - 1) / 2, 9, 0.45)); grp.add(b);
+      addLabel('kivisokkel vana maja pikkuses', P(50, 9, 1.6));
+    }
+    v.vols.forEach(function (o) {
+      const res = volume(grp, o, [v.brick ? M.brick : M.wall, M.roof]);
+      if (o.e0 === o.e1) addLabel('+' + fmt(o.r0), res.R0.clone().add(res.R1).multiplyScalar(0.5).add(new THREE.Vector3(0, 0.6, 0)));
+      else { addLabel('+' + fmt(o.r0), res.R0.clone().add(new THREE.Vector3(2, 0.6, 0))); addLabel('+' + fmt(o.r1), res.R1.clone().add(new THREE.Vector3(-2, 0.6, 0))); }
+    });
+    (v.balc || []).forEach(function (b) { b.levels.forEach(function (k) {
+      const fl = DATA.socle + k * DATA.fh, w = b.x1 - b.x0, d = b.y1 - b.y0;
+      const s = new THREE.Mesh(new THREE.BoxGeometry(w, 0.22, d), M.deck); s.position.copy(P((b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2, fl - 0.11)); grp.add(s);
+      const r = new THREE.Mesh(new THREE.BoxGeometry(w, 1.05, 0.06), M.dark); r.position.copy(P((b.x0 + b.x1) / 2, b.y1, fl + 0.52)); grp.add(r);
+      [b.x0, b.x1].forEach(function (x) { const q = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.05, d), M.dark); q.position.copy(P(x, (b.y0 + b.y1) / 2, fl + 0.52)); grp.add(q); });
+    }); });
+    (v.logg || []).forEach(function (g) { g.levels.forEach(function (k) {
+      const fl = DATA.socle + k * DATA.fh;
+      const q = new THREE.Mesh(new THREE.BoxGeometry(g.x1 - g.x0, 2.5, 0.12), M.dark); q.position.copy(P((g.x0 + g.x1) / 2, g.y + 0.03, fl + 1.25)); grp.add(q);
+    }); });
+    const plain = 'background:transparent;border:0;color:var(--muted);font-family:var(--f-body)';
+    addLabel('Emajõgi · tagaväljaku terrassid', P(82, Z[1] + 16, 0.5), plain);
+    addLabel('esiväljak · künnapuu', P(-12, -14, 0.5), plain);
+  }
+  function setCam() {
+    const cx = 34, cy = 4, dist = 118 / (2 * Math.tan(camera.fov * Math.PI / 360) * Math.max(camera.aspect, 1)) * 1.1;
+    controls.target.copy(P(cx, cy - 8, 5));
+    if (state.view === 'north') camera.position.copy(P(cx, cy + dist, 7));
+    else if (state.view === 'south') camera.position.copy(P(cx, cy - dist, 7));
+    else camera.position.copy(P(cx + dist * 0.42, cy + dist * 0.72, dist * 0.4));
+    controls.update();
+  }
+  function size() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  function theme() { scene.background = new THREE.Color(css('--surface') || '#ffffff'); }
+  function press(prefix, val) {
+    document.querySelectorAll('button[id^="' + prefix + '-"]').forEach(b => b.setAttribute('aria-pressed', b.id === prefix + '-' + val ? 'true' : 'false'));
+  }
+  DATA.variants.forEach(v => document.getElementById('c-' + v.key).addEventListener('click', () => { state.key = v.key; press('c', v.key); build(); }));
+  ['iso', 'north', 'south'].forEach(v => document.getElementById('v-' + v).addEventListener('click', () => { state.view = v; press('v', v); setCam(); }));
+  window.addEventListener('resize', size);
+  new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
+  theme(); size(); build(); setCam();
+  const v3 = new THREE.Vector3();
+  (function tick() {
+    controls.update(); renderer.render(scene, camera);
+    const w = stage.clientWidth, h = stage.clientHeight;
+    labels.forEach(function (l) {
+      v3.copy(l.pos).project(camera);
+      const vis = v3.z < 1 && Math.abs(v3.x) < 1.05 && Math.abs(v3.y) < 1.05;
+      l.el.style.display = vis ? 'block' : 'none';
+      if (vis) { l.el.style.left = ((v3.x + 1) / 2 * w) + 'px'; l.el.style.top = ((1 - v3.y) / 2 * h) + 'px'; }
+    });
+    requestAnimationFrame(tick);
+  })();
+})();
+</script></body></html>

@@ -1,0 +1,25 @@
+# ehitusväljund, vahefailid ja allalaaditud paketid (taastatavad skriptidega)
+__pycache__/
+*.pyc
+*.tmp
+*.zip
+shots/
+blender/pakett/blend/
+blender/pakett/assets/
+blender/out/
+blender/out_eel/
+blender/jobs/
+blender/jobs_small/
+blender/logs_*.txt
+dp2/render/
+dp2/jobs/
+andmed/pipes/ok.json
+
+# privaatne osa (lähtedokumendid, majandus, õigus, teiste fotod) on eraldi privaatses hoidlas
+privaatne/
+
+# võtmed ja keskkond
+.env
+.env.*
+*.pem
+*.key

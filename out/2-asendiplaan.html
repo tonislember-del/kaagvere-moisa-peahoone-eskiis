@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kaagvere peahoone asendiplaan</title>
+<meta name="claude:search" content="Asendiplaani skeem mõõtkavas 1:500: uus hoone kahes variandis lammutatud koolimaja 87 × 18 m kontuuri sees. Näha on peatelg esiväljakult tagaväljakule ja Emajõele, katuseharja suund, korruselisus ja tinglik parkla.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600&display=swap" rel="stylesheet"><style>
+:root{--bg:#f1f2ef;--surface:#ffffff;--ink:#1d2530;--muted:#5b6672;--line:#d5d9d6;--accent:#2f5d50;
+--ok:#1f6b45;--ok-bg:#dff0e6;--warn:#8a5a00;--warn-bg:#fbeecb;--bad:#a1271f;--bad-bg:#f8dcd8;--sheet:#fbfaf6;
+--f-display:'IBM Plex Serif',Georgia,serif;--f-body:'IBM Plex Sans','Segoe UI',Helvetica,Arial,sans-serif;--f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+/* paigutus: üks veerg, tehniline leht; joonised omaette keritavatel paberlehtedel */}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14181d;--surface:#1c2228;--ink:#e6e9ec;--muted:#9aa5b0;--line:#2f3841;--accent:#7fc0aa;
+--ok:#8fd9b0;--ok-bg:#173526;--warn:#f0c869;--warn-bg:#3a2e10;--bad:#f2a199;--bad-bg:#40191a;}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14181d;--surface:#1c2228;--ink:#e6e9ec;--muted:#9aa5b0;--line:#2f3841;--accent:#7fc0aa;
+--ok:#8fd9b0;--ok-bg:#173526;--warn:#f0c869;--warn-bg:#3a2e10;--bad:#f2a199;--bad-bg:#40191a;}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--f-display);font-weight:600;font-size:28px;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:0;text-wrap:balance}
+h3{font-size:15px;font-weight:600;margin:0}
+p{margin:0;max-width:72ch}.lead{color:var(--muted)}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+header{display:flex;flex-direction:column;gap:8px}
+.note{border-left:3px solid var(--warn);background:var(--warn-bg);color:var(--ink);padding:10px 14px;border-radius:0 6px 6px 0;font-size:14px}
+.note b{color:var(--warn)}
+section{display:flex;flex-direction:column;gap:12px}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:6px;overflow-x:auto;padding:6px}
+.sheet svg{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+button{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--f-mono);font-size:13px;white-space:nowrap}
+tr.sum td{font-weight:600;background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill.ok{background:var(--ok-bg);color:var(--ok)}.pill.warn{background:var(--warn-bg);color:var(--warn)}.pill.bad{background:var(--bad-bg);color:var(--bad)}
+.kt{font-family:var(--f-mono);font-size:12px;color:var(--warn);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:75ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:22px;height:12px;display:inline-block;border:1px solid var(--line)}
+small{color:var(--muted)}
+</style></head>
+<body><main><header><span class="eyebrow">Kaagvere mõis · Mõisaköögi tee 7 · eel-eskiis 14.12.2026</span><h1>Kaagvere peahoone asendiplaan</h1><p class="lead">Uus hoone vana koolimaja gabariidi sees, peatelg ja katuseharja suund. Põhi on üleval.</p></header><div class="note"><b>Lähtefailid puuduvad.</b> Eritingimused 24139ET1 ja Muinsuskaitseameti seisukoht 5-10/2273-1 ei jõudnud töösessiooni. Kõik normid ja lähteandmed on võetud ülesande tekstist; viited dokumendipunktidele on edastatud kujul ja originaaliga võrdlemata. Märge <span class="kt">[KONTROLLIMATA]</span> tähistab eeldust, mille kohta mõõt või allikas puudub.</div>
+<section><h2>Variant A</h2><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" width="302.0mm" height="178.0mm" viewBox="0 0 302.0 178.0" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><pattern id="hP" width="2.5" height="2.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.5" stroke="#9aa3ad" stroke-width="0.25"/></pattern></defs>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<text x="8" y="8" font-size="4.2" font-weight="600" fill="#1d2530">Variant A · asendiplaani skeem · M 1:500</text>
+<text x="151.0" y="26.0" font-size="3.0" text-anchor="middle" font-weight="600" fill="#2c5f8a" >EMAJÕGI</text>
+<text x="151.0" y="35.0" font-size="2.3" text-anchor="middle" font-weight="400" fill="#3f6b4f" >park · K1 krundi põhjaosa (ET 5.2 p2: üks krunt peahoone alaga)</text>
+<text x="179.0" y="61.0" font-size="2.6" text-anchor="start" font-weight="600" fill="#55606c" >TAGAVÄLJAK</text>
+<text x="179.0" y="127.0" font-size="2.6" text-anchor="start" font-weight="600" fill="#55606c" >ESIVÄLJAK</text>
+<rect x="64.0" y="74.0" width="174.0" height="36.0" fill="none" stroke="#55606c" stroke-width="0.45" stroke-dasharray="3 1.5"/>
+<text x="65.0" y="71.6" font-size="2.1" text-anchor="start" font-weight="400" fill="#55606c" >lammutatud koolimaja gabariit 87 × 18 m (ehitisealune 1 443 m², EHR 104039296; täpne kuju [KONTROLLIMATA])</text>
+<rect x="26.0" y="126.0" width="30.0" height="10.0" fill="url(#hP)" stroke="#8b96a1" stroke-width="0.25"/>
+<line x1="31.0" y1="136.0" x2="31.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="36.0" y1="136.0" x2="36.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="41.0" y1="136.0" x2="41.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="46.0" y1="136.0" x2="46.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="51.0" y1="136.0" x2="51.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<text x="41.0" y="142.4" font-size="2.1" text-anchor="middle" font-weight="400" fill="#55606c" >avatud parkla 6 kohta (asukoht tinglik)</text>
+<rect x="246.0" y="126.0" width="30.0" height="10.0" fill="url(#hP)" stroke="#8b96a1" stroke-width="0.25"/>
+<line x1="251.0" y1="136.0" x2="251.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="256.0" y1="136.0" x2="256.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="261.0" y1="136.0" x2="261.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="266.0" y1="136.0" x2="266.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="271.0" y1="136.0" x2="271.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<text x="261.0" y="142.4" font-size="2.1" text-anchor="middle" font-weight="400" fill="#55606c" >avatud parkla 6 kohta (asukoht tinglik)</text>
+<rect x="118.4" y="80.5" width="17.6" height="23.0" fill="#c9d3cf" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="129.9" y1="92.0" x2="136.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="118.4" y1="103.5" x2="129.9" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="118.4" y1="80.5" x2="129.9" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<rect x="136.0" y="79.0" width="30.0" height="26.0" fill="#8fa69d" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="149.0" y1="92.0" x2="153.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="136.0" y1="105.0" x2="149.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="136.0" y1="79.0" x2="149.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="166.0" y1="105.0" x2="153.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="166.0" y1="79.0" x2="153.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<rect x="166.0" y="80.5" width="17.6" height="23.0" fill="#c9d3cf" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="166.0" y1="92.0" x2="172.1" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="183.6" y1="103.5" x2="172.1" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="183.6" y1="80.5" x2="172.1" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<text x="142.0" y="85.24" font-size="2.6" text-anchor="middle" font-weight="700" fill="#1d2530" >3 k</text>
+<text x="130.2" y="85.76" font-size="2.4" text-anchor="middle" font-weight="600" fill="#1d2530" >2 k</text>
+<text x="171.8" y="85.76" font-size="2.4" text-anchor="middle" font-weight="600" fill="#1d2530" >2 k</text>
+<line x1="151.0" y1="150.0" x2="151.0" y2="41.0" stroke="#b3261e" stroke-width="0.35" stroke-dasharray="5 1.2 0.8 1.2"/>
+<path d="M151.0 38.0 l-1.6 4.5 h3.2 z" fill="#b3261e"/>
+<text x="148.0" y="49.0" font-size="2.2" text-anchor="end" font-weight="400" fill="#b3261e" >peatelg: esiväljak → tagaväljak → Emajõgi</text>
+<text x="240.0" y="93.2" font-size="2.1" text-anchor="start" font-weight="400" fill="#8a3b2a" >← katuseharja suund →</text>
+<text x="240.0" y="99.2" font-size="2.0" text-anchor="start" font-weight="400" fill="#8a3b2a" >piki ajaloolist pikitelge</text>
+<text x="240.0" y="104.8" font-size="2.0" text-anchor="start" font-weight="400" fill="#8a3b2a" >[KONTROLLIMATA]</text>
+<text x="154.0" y="117.2" font-size="2.4" text-anchor="start" font-weight="600" fill="#1d2530" >uus hoone 32,60 × 13,00 m · ehitisealune 397,40 m²</text>
+<text x="91.2" y="93.6" font-size="2.0" text-anchor="middle" font-weight="400" fill="#55606c" >varu 27,20 m</text>
+<text x="210.8" y="93.6" font-size="2.0" text-anchor="middle" font-weight="400" fill="#1d2530" ></text>
+<rect x="8.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="28.0" y="170.0" width="20.0" height="1.4" fill="#fff" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="48.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="68.0" y="170.0" width="20.0" height="1.4" fill="#fff" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="88.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<text x="8.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">0</text>
+<text x="28.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">10</text>
+<text x="48.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">20</text>
+<text x="68.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">30</text>
+<text x="88.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">40</text>
+<text x="108.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">50</text>
+<text x="111.0" y="171.5" font-size="2.2" fill="#1d2530">m · M 1:500</text>
+<circle cx="286.0" cy="164.0" r="5" fill="none" stroke="#1d2530" stroke-width="0.25"/>
+<path d="M286.0 159.6 l-2.3 7.6 l2.3 -1.6 l2.3 1.6 z" fill="#1d2530"/>
+<text x="286.0" y="157.8" font-size="2.8" font-weight="700" text-anchor="middle" fill="#1d2530">N</text>
+<text x="286.0" y="172.6" font-size="1.9" text-anchor="middle" fill="#55606c">[KONTROLLIMATA]</text>
+</svg></div><p>Hoone on paigutatud lammutatud koolimaja gabariidi keskele: otstes jääb varu 27,20 m, esi- ja tagaküljel 2,50 m. Peasissepääs on peateljel esiväljaku poolt, tagaväljakule pääseb sama fuajee kaudu.</p></section><section><h2>Variant B</h2><div class="sheet"><svg xmlns="http://www.w3.org/2000/svg" width="302.0mm" height="178.0mm" viewBox="0 0 302.0 178.0" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><pattern id="hP" width="2.5" height="2.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.5" stroke="#9aa3ad" stroke-width="0.25"/></pattern></defs>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<text x="8" y="8" font-size="4.2" font-weight="600" fill="#1d2530">Variant B · asendiplaani skeem · M 1:500</text>
+<text x="151.0" y="26.0" font-size="3.0" text-anchor="middle" font-weight="600" fill="#2c5f8a" >EMAJÕGI</text>
+<text x="151.0" y="35.0" font-size="2.3" text-anchor="middle" font-weight="400" fill="#3f6b4f" >park · K1 krundi põhjaosa (ET 5.2 p2: üks krunt peahoone alaga)</text>
+<text x="179.0" y="61.0" font-size="2.6" text-anchor="start" font-weight="600" fill="#55606c" >TAGAVÄLJAK</text>
+<text x="179.0" y="127.0" font-size="2.6" text-anchor="start" font-weight="600" fill="#55606c" >ESIVÄLJAK</text>
+<rect x="64.0" y="74.0" width="174.0" height="36.0" fill="none" stroke="#55606c" stroke-width="0.45" stroke-dasharray="3 1.5"/>
+<text x="65.0" y="71.6" font-size="2.1" text-anchor="start" font-weight="400" fill="#55606c" >lammutatud koolimaja gabariit 87 × 18 m (ehitisealune 1 443 m², EHR 104039296; täpne kuju [KONTROLLIMATA])</text>
+<rect x="-9.0" y="126.0" width="65.0" height="10.0" fill="url(#hP)" stroke="#8b96a1" stroke-width="0.25"/>
+<line x1="-4.0" y1="136.0" x2="-4.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="1.0" y1="136.0" x2="1.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="6.0" y1="136.0" x2="6.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="11.0" y1="136.0" x2="11.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="16.0" y1="136.0" x2="16.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="21.0" y1="136.0" x2="21.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="26.0" y1="136.0" x2="26.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="31.0" y1="136.0" x2="31.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="36.0" y1="136.0" x2="36.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="41.0" y1="136.0" x2="41.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="46.0" y1="136.0" x2="46.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="51.0" y1="136.0" x2="51.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<text x="23.5" y="142.4" font-size="2.1" text-anchor="middle" font-weight="400" fill="#55606c" >avatud parkla 13 kohta (asukoht tinglik)</text>
+<rect x="246.0" y="126.0" width="65.0" height="10.0" fill="url(#hP)" stroke="#8b96a1" stroke-width="0.25"/>
+<line x1="251.0" y1="136.0" x2="251.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="256.0" y1="136.0" x2="256.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="261.0" y1="136.0" x2="261.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="266.0" y1="136.0" x2="266.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="271.0" y1="136.0" x2="271.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="276.0" y1="136.0" x2="276.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="281.0" y1="136.0" x2="281.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="286.0" y1="136.0" x2="286.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="291.0" y1="136.0" x2="291.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="296.0" y1="136.0" x2="296.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="301.0" y1="136.0" x2="301.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<line x1="306.0" y1="136.0" x2="306.0" y2="126.0" stroke="#8b96a1" stroke-width="0.2"/>
+<text x="278.5" y="142.4" font-size="2.1" text-anchor="middle" font-weight="400" fill="#55606c" >avatud parkla 13 kohta (asukoht tinglik)</text>
+<rect x="85.5" y="80.7" width="39.5" height="22.6" fill="#c9d3cf" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="96.8" y1="92.0" x2="125.0" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="85.5" y1="103.3" x2="96.8" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="85.5" y1="80.7" x2="96.8" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<rect x="125.0" y="77.3" width="52.0" height="29.4" fill="#8fa69d" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="139.7" y1="92.0" x2="162.3" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="125.0" y1="106.7" x2="139.7" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="125.0" y1="77.3" x2="139.7" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="177.0" y1="106.7" x2="162.3" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="177.0" y1="77.3" x2="162.3" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<rect x="177.0" y="80.7" width="39.5" height="22.6" fill="#c9d3cf" stroke="#1d2530" stroke-width="0.4"/>
+<line x1="177.0" y1="92.0" x2="205.2" y2="92.0" stroke="#8a3b2a" stroke-width="0.9"/>
+<line x1="216.5" y1="103.3" x2="205.2" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<line x1="216.5" y1="80.7" x2="205.2" y2="92.0" stroke="#8a3b2a" stroke-width="0.3"/>
+<text x="142.0" y="84.36" font-size="2.6" text-anchor="middle" font-weight="700" fill="#1d2530" >3 k</text>
+<text x="108.25" y="84.94" font-size="2.4" text-anchor="middle" font-weight="600" fill="#1d2530" >2 k</text>
+<text x="193.75" y="84.94" font-size="2.4" text-anchor="middle" font-weight="600" fill="#1d2530" >2 k</text>
+<line x1="151.0" y1="150.0" x2="151.0" y2="41.0" stroke="#b3261e" stroke-width="0.35" stroke-dasharray="5 1.2 0.8 1.2"/>
+<path d="M151.0 38.0 l-1.6 4.5 h3.2 z" fill="#b3261e"/>
+<text x="148.0" y="49.0" font-size="2.2" text-anchor="end" font-weight="400" fill="#b3261e" >peatelg: esiväljak → tagaväljak → Emajõgi</text>
+<text x="240.0" y="93.2" font-size="2.1" text-anchor="start" font-weight="400" fill="#8a3b2a" >← katuseharja suund →</text>
+<text x="240.0" y="99.2" font-size="2.0" text-anchor="start" font-weight="400" fill="#8a3b2a" >piki ajaloolist pikitelge</text>
+<text x="240.0" y="104.8" font-size="2.0" text-anchor="start" font-weight="400" fill="#8a3b2a" >[KONTROLLIMATA]</text>
+<text x="154.0" y="117.2" font-size="2.4" text-anchor="start" font-weight="600" fill="#1d2530" >uus hoone 65,50 × 14,70 m · ehitisealune 828,55 m²</text>
+<text x="74.75" y="93.6" font-size="2.0" text-anchor="middle" font-weight="400" fill="#55606c" >varu 10,75 m</text>
+<text x="227.25" y="93.6" font-size="2.0" text-anchor="middle" font-weight="400" fill="#1d2530" ></text>
+<rect x="8.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="28.0" y="170.0" width="20.0" height="1.4" fill="#fff" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="48.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="68.0" y="170.0" width="20.0" height="1.4" fill="#fff" stroke="#1d2530" stroke-width="0.15"/>
+<rect x="88.0" y="170.0" width="20.0" height="1.4" fill="#1d2530" stroke="#1d2530" stroke-width="0.15"/>
+<text x="8.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">0</text>
+<text x="28.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">10</text>
+<text x="48.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">20</text>
+<text x="68.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">30</text>
+<text x="88.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">40</text>
+<text x="108.0" y="174.4" font-size="2.2" text-anchor="middle" fill="#1d2530">50</text>
+<text x="111.0" y="171.5" font-size="2.2" fill="#1d2530">m · M 1:500</text>
+<circle cx="286.0" cy="164.0" r="5" fill="none" stroke="#1d2530" stroke-width="0.25"/>
+<path d="M286.0 159.6 l-2.3 7.6 l2.3 -1.6 l2.3 1.6 z" fill="#1d2530"/>
+<text x="286.0" y="157.8" font-size="2.8" font-weight="700" text-anchor="middle" fill="#1d2530">N</text>
+<text x="286.0" y="172.6" font-size="1.9" text-anchor="middle" fill="#55606c">[KONTROLLIMATA]</text>
+</svg></div><p>Hoone on paigutatud lammutatud koolimaja gabariidi keskele: otstes jääb varu 10,75 m, esi- ja tagaküljel 1,65 m. Peasissepääse on kaks, sümmeetriliselt kummalgi pool keskosa; peateljel on keskosa rõdu, mitte uks.</p></section><section><h2>Eeldused</h2><ul><li>Vana koolimaja mõõdud 87 × 18 m annavad 1 566 m², ehitisealune pind on aga 1 443 m². Hoone ei olnud seega täisristkülik. Joonisel on gabariitristkülik; tegeliku vundamendi kuju <span class="kt">[KONTROLLIMATA]</span>, mistõttu uue hoone püsimine vana jalajälje sees on tõendatud ainult gabariidi suhtes.</li><li>Hoone asend gabariidi sees (tsentreeritud) on eeldus. Kui ajalooline peahoone oli koolimajast lühem ja paiknes nihkes, tuleb hoone siduda ajaloolise peahoone, mitte koolimaja teljega <span class="kt">[KONTROLLIMATA]</span>.</li><li>Katuseharja suund on eeldatud piki 87 m pikkust külge. Ajaloolise peahoone harja suund <span class="kt">[KONTROLLIMATA]</span>.</li><li>Parklad on joonisel tinglikult esiväljaku servades väljaspool peatelge. Parkla asukoht kaitsevööndis ja esiväljaku suhtes vajab Muinsuskaitseameti seisukohta; kohtade arv on eeldatud üks koht korteri kohta pluss külalised <span class="kt">[KONTROLLIMATA]</span>.</li><li>Kaitsevööndi idaosa kuni kaks hoonet ei ole sellel skeemil, sest nende asukoht ei kuulu ülesandesse.</li></ul></section></main></body></html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#dfe6ec;overflow:hidden}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/exporters/GLTFExporter.js"></script>
+<script src="../r14_3d.js"></script></head><body><script>
+// Ridaelamu alusvaade AI-renderduse jaoks. ?v=B|E (r14_3d.js) &mode=clay|varv &view=S|N|A
+// Koordinaadid: x piki maja (boks 1 = x 0, lääs), y üles, z: esikülg (lõuna) z = 0, aiakülg (põhi) z = -sügavus.
+const Q = new URLSearchParams(location.search), V = RH[Q.get('v') || 'B'], MODE = Q.get('mode') || 'varv', VIEW = Q.get('view') || 'S';
+const CL = MODE === 'clay';
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setPixelRatio(1); R.setSize(innerWidth, innerHeight); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); S.background = new THREE.Color(0xd3dde6);
+const cam = new THREE.PerspectiveCamera(36, innerWidth / innerHeight, 0.5, 800);
+S.add(new THREE.HemisphereLight(0xf0f4f8, 0x5d6b4a, 0.6));
+const sun = new THREE.DirectionalLight(0xfff1dc, 0.9); sun.position.set(...(VIEW === 'N' ? [-25, 30, -60] : [-35, 38, 40]));   // aiakülje vaates õhtupäike loodest sun.castShadow = true;
+sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, {left: -60, right: 60, top: 50, bottom: -50, near: 1, far: 220}); S.add(sun);
+function tex(draw, w, h, rx, ry) { const c = document.createElement('canvas'); c.width = c.height = 256; draw(c.getContext('2d'));
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(w / rx, h / ry); return t; }
+const boards = (base, line) => (w, h) => tex(g => { g.fillStyle = base; g.fillRect(0, 0, 256, 256); g.strokeStyle = line; g.lineWidth = 3;
+  for (let x = 0; x <= 256; x += 16) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 256); g.stroke(); } }, w, h, 2.56, 2.56);
+const brick = (w, h) => tex(g => { g.fillStyle = '#93493a'; g.fillRect(0, 0, 256, 256); g.strokeStyle = '#d6cbbd'; g.lineWidth = 2;
+  for (let y = 0, r = 0; y < 256; y += 12, r++) { g.beginPath(); g.moveTo(0, y); g.lineTo(256, y); g.stroke();
+    for (let x = (r % 2) * 16; x < 256; x += 32) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 12); g.stroke(); } } }, w, h, 1.6, 1.6);
+const M = o => new THREE.MeshStandardMaterial(Object.assign({roughness: 0.85, metalness: 0}, o));
+const WALL = {larch: boards('#b98d5c', '#8d6a42'), black: boards('#2c2e30', '#46494c')};
+const clayW = M({color: 0xd2cfc9}), clayR = M({color: 0x8c8f92}), clayP = M({color: 0xa99f95});
+const wallMat = (kind, w, h, side) => CL ? clayW : M({map: WALL[kind](w, h), side: side || THREE.FrontSide});
+const roofMat = CL ? clayR : M({color: 0x565b60, roughness: 0.65, metalness: 0.2});
+const glass = M({color: 0x2f3b45, roughness: 0.1, metalness: 0.5});
+const dark = M({color: 0x24282b}), sock = M({color: CL ? 0xb8b5b0 : 0xa6a097}), oak = CL ? clayP : M({color: 0x6b4a2e});
+const deck = M({color: CL ? 0xc2bdb5 : 0xa98a64}), slat = M({color: CL ? 0xc8c4bd : 0xc49c68});
+function add(m) { m.castShadow = m.receiveShadow = true; S.add(m); return m; }
+function box(w, h, d, mat, x, y, z) { const m = add(new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat)); m.position.set(x, y, z); return m; }
+function tri(a, h, len, mat) { const s = new THREE.Shape(); s.moveTo(0, 0); s.lineTo(a, 0); s.lineTo(a / 2, h); s.lineTo(0, 0);
+  return add(new THREE.Mesh(new THREE.ExtrudeGeometry(s, {depth: len, bevelEnabled: false}), mat)); }
+function shape(pts, mat, z) { const s = new THREE.Shape(); s.moveTo(pts[0][0], pts[0][1]); pts.slice(1).forEach(p => s.lineTo(p[0], p[1]));
+  const m = add(new THREE.Mesh(new THREE.ShapeGeometry(s), mat)); m.position.z = z; return m; }
+const OV = 0.35, TH = 0.12, D = V.depth, H = V.ridge - V.eave, F2 = 0.3 + V.fh;
+// maapind, kruusaparkla puudega (ET p 5.4.8), kõnnitee, pargipuud
+const gr = add(new THREE.Mesh(new THREE.PlaneGeometry(600, 600), M({color: 0x6f8a4f}))); gr.rotation.x = -Math.PI / 2;
+const pk = add(new THREE.Mesh(new THREE.PlaneGeometry(V.L + 4, 8.5), M({color: 0xbcb4a4}))); pk.rotation.x = -Math.PI / 2; pk.position.set(V.L / 2, 0.01, 7.4);
+const walk = add(new THREE.Mesh(new THREE.PlaneGeometry(V.L, 2.2), M({color: 0xcfc8b8}))); walk.rotation.x = -Math.PI / 2; walk.position.set(V.L / 2, 0.015, 1.6);
+function tree(x, z, r) { box(0.35, 3.0, 0.35, M({color: 0x4a3a2a}), x, 1.5, z);
+  const s = add(new THREE.Mesh(new THREE.SphereGeometry(r, 18, 14), M({color: 0x47613a}))); s.scale.y = 1.15; s.position.set(x, 3.0 + r * 0.85, z); }
+for (const [tx, tz, r] of (VIEW === 'A' ? [[V.L * 0.33, 7.4, 1.8], [V.L * 0.67, 7.4, 1.8]] : [[V.L + 1.5, 9.5, 1.8]])) tree(tx, tz, r);   // parkla puud (ET p 5.4.8)
+const PARK = {S: [[-14, -22, 3.8], [V.L + 12, -20, 4.2], [V.L * 0.35, -34, 4.6], [V.L * 0.7, -30, 4.0], [-20, 6, 3.4]],
+  N: [[-16, -6, 3.8], [V.L + 14, 4, 4.2], [-6, 14, 3.6], [V.L * 0.5, 22, 4.4], [V.L + 20, -40, 4.0]],
+  A: [[-14, -22, 3.8], [V.L * 0.35, -36, 4.6], [V.L * 0.7, -32, 4.0], [-18, -40, 4.2], [V.L + 6, -46, 4.4]]};
+(PARK[VIEW] || []).forEach(t => tree(...t));
+function winF(x0, x1, y0, y1, z, out) {   // aken esi- (out=+1) või aiaküljel (out=-1)
+  box(x1 - x0 + 0.12, y1 - y0 + 0.12, 0.05, dark, (x0 + x1) / 2, (y0 + y1) / 2, z + out * 0.02);
+  box(x1 - x0, y1 - y0, 0.06, glass, (x0 + x1) / 2, (y0 + y1) / 2, z + out * 0.045); }
+function winS(zc, z0, z1, y0, y1, x, out) { // aken otsaseinal (x = 0 või L)
+  box(0.05, y1 - y0 + 0.12, z1 - z0 + 0.12, dark, x + out * 0.02, (y0 + y1) / 2, zc);
+  box(0.06, y1 - y0, z1 - z0, glass, x + out * 0.045, (y0 + y1) / 2, zc); }
+const N0 = S.children.length;
+for (const u of V.units) {             // seinad, sokkel, avad, terrass
+  const x0 = u.x, w = u.w, zf = -u.off, zb = zf - D, cx = x0 + w / 2, cz = zf - D / 2;
+  box(w, 0.3, D, sock, cx, 0.15, cz);
+  box(w, V.eave - 0.3, D, wallMat(u.mat, w, V.eave), cx, 0.3 + (V.eave - 0.3) / 2, cz);
+  // esikülg: vana tellise portaal, välisuks, panipaiga uks, aken
+  box(1.8, 2.75, 0.06, CL ? clayP : M({map: brick(1.8, 2.75)}), x0 + 1.4, 0.3 + 1.375, zf + 0.03);
+  box(1.0, 2.2, 0.08, dark, x0 + 1.4, 0.3 + 1.1, zf + 0.05);
+  box(1.0, 2.1, 0.06, oak, x0 + 3.0, 0.3 + 1.05, zf + 0.03);
+  if (w - 4.4 > 0.6) winF(x0 + 3.8, x0 + w - 0.6, 1.0, 2.4, zf, 1);
+  // aiakülg: suur klaas maapinnal ja terrass (terrass ei lähe ehitisealuse pinna sisse)
+  winF(x0 + 0.7, x0 + w - 0.7, 0.3, 2.75, zb, -1);
+  box(w - 0.4, 0.12, 3.0, deck, cx, 0.06, zb - 1.5);
+  if (V.saw) {
+    for (const k of [0.33, 0.67]) { winF(x0 + w * k - 0.55, x0 + w * k + 0.55, F2 + 0.35, F2 + 2.25, zf, 1);
+      for (let i = 0; i < 6; i++) box(0.07, 1.0, 0.07, slat, x0 + w * k - 0.55 + i * 0.22, F2 + 0.6, zf + 0.14); }
+    winF(x0 + 0.85, x0 + w - 0.85, F2 + 0.05, F2 + 2.3, zb, -1);
+  } else if (V.knee >= 2) {
+    for (const k of [0.32, 0.68]) winF(x0 + w * k - 0.55, x0 + w * k + 0.55, F2 + 0.6, F2 + 1.9, zf, 1);
+    winF(x0 + 0.8, x0 + w - 0.8, F2 + 0.6, F2 + 2.35, zb, -1);
+  }
+}
+const first = V.units[0], last = V.units[V.units.length - 1];          // otsaseinte aknad (tinglikud)
+for (const [u, x, out] of [[first, 0, -1], [last, V.L, 1]]) { const zf = -u.off;
+  winS(zf - D * 0.3, zf - D * 0.3 - 0.7, zf - D * 0.3 + 0.7, 1.0, 2.4, x, out);
+  if (V.saw || V.knee >= 2) winS(zf - D * 0.6, zf - D * 0.6 - 0.6, zf - D * 0.6 + 0.6, F2 + 0.6, F2 + 1.9, x, out); }
+if (V.saw) {                            // viil igal boksil, hari risti reaga
+  const p = Math.atan(H / (V.units[0].w / 2));
+  for (const u of V.units) {
+    const x0 = u.x, w = u.w, zb = -u.off - D, zf = -u.off;
+    const g = tri(w, H, D, wallMat('black', w, H)); g.position.set(x0, V.eave, zb);
+    const d = 0.45, s = 0.4, yi = V.eave + d * Math.tan(p) - s / Math.cos(p);          // süvistatud lehisepind mõlemas viilus
+    const pts = [[x0 + d, 0.3], [x0 + w - d, 0.3], [x0 + w - d, yi], [x0 + w / 2, V.ridge - s / Math.cos(p)], [x0 + d, yi]];
+    shape(pts, wallMat('larch', w, V.ridge), zf + 0.025);
+    shape(pts, wallMat('larch', w, V.ridge, THREE.DoubleSide), zb - 0.025);
+    const ty = 0.3 + 2 * V.fh + 0.25;                                                   // kolmnurkne viiluaken aiaküljel
+    shape([[x0 + w / 2 - 1.0, ty], [x0 + w / 2 + 1.0, ty], [x0 + w / 2, V.ridge - 0.75]], M({color: 0x2f3b45, roughness: 0.1, metalness: 0.5, side: THREE.DoubleSide}), zb - 0.06);
+    const half = w / 2 + OV, len = half / Math.cos(p);
+    for (const sgn of [1, -1]) {
+      const pl = box(len, TH, D + 2 * OV, roofMat, 0, 0, zf - D / 2);
+      pl.rotation.z = sgn * p;
+      pl.position.x = x0 + w / 2 - sgn * (half / 2); pl.position.y = V.ridge - (half / 2) * Math.tan(p) - TH / (2 * Math.cos(p));   // katuse välispind lõpeb harja kõrgusel
+    }
+  }
+} else {                                // hari piki maja, iga rühm oma katusega
+  const p = Math.atan(H / (D / 2));
+  for (const g of V.groups) {
+    const zf = -g.off;
+    const a = tri(D, H, g.w, wallMat(g.mat, g.w, H)); a.rotation.y = Math.PI / 2; a.position.set(g.x, V.eave, zf);
+    const half = D / 2 + OV, len = half / Math.cos(p);
+    for (const sgn of [1, -1]) {
+      const pl = box(g.w + 2 * OV, TH, len, roofMat, g.x + g.w / 2, 0, 0);
+      pl.rotation.x = sgn * p;
+      pl.position.z = zf - D / 2 + sgn * (half / 2); pl.position.y = V.ridge - (half / 2) * Math.tan(p) - TH / (2 * Math.cos(p));   // katuse välispind lõpeb harja kõrgusel
+    }
+  }
+}
+const N1 = S.children.length;
+const VIEWS = {
+  S: {pos: [-9, 1.7, 25], tgt: [V.L * 0.47, 3.6, -4], fov: 36},                 // parkla poolt, silmade kõrguselt
+  N: {pos: [V.L + 9, 1.7, -D - 26], tgt: [V.L * 0.5, 3.4, -D + 2], fov: 36},    // aiakülg pargi poolt
+  A: {pos: [V.L + 26, 24, 34], tgt: [V.L * 0.45, 1.5, -6], fov: 34},            // linnulennult kagust
+};
+const vw = VIEWS[VIEW]; cam.fov = vw.fov; cam.updateProjectionMatrix();
+cam.position.set(...vw.pos); cam.lookAt(...vw.tgt);
+R.render(S, cam); document.title = 'ok';
+if (new URLSearchParams(location.search).get('export')) {     // 3D-mudel renderdusprogrammi jaoks: ainult hoone, ilma maapinna ja puudeta
+  const grp = new THREE.Group(); S.children.slice(N0, N1).forEach(o => grp.add(o.clone()));
+  new THREE.GLTFExporter().parse(grp, buf => { const b = new Uint8Array(buf); let s = '';
+    for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192));
+    window.GLB = btoa(s); document.title = 'glb'; }, {binary: true});
+}
+
+</script></body></html>
