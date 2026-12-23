@@ -10,6 +10,7 @@ koordinaatidest; kontrollimata eeldused on lehtedel märgitud [KONTROLLIMATA].
 |---|---|
 | `dp2/` | Kehtivate tingimuste piires DP neli lahendust (DP-1 torn ja tiib, DP-2 mõisahoone, DP-3 mõisavilla, DP-4 mõisa ridaelamu): mudel, kontrollid, asendiplaanid, renderdused ja leht |
 | `dp2/site/index.html` | Avalik DP leht koos renderdustega (`dp2/site/img/`) |
+| `dp2/site3d/` | Interaktiivne 3D-vaade (three.js): `index.html` ja andmed kaustas `data/`, mille teeb `dp2/viewer3d.py` |
 | `dp2/variants.py` | Krundid, hoonestusalad, teed, parkimine, valgustid ja kõigi piiride kontrollid (`assert`) |
 | `dp2/siteplan.py`, `dp2/svg/` | Asendiplaanid SVG-na |
 | `dp2/scene.py`, `blender/kaagvere_render_v3.py` | Blenderi stseenid ja renderdamine |
@@ -30,7 +31,10 @@ python3 variants.py          # mudel ja kontrollid
 python3 siteplan.py          # asendiplaanid
 python3 scene.py             # Blenderi stseenid kausta dp2/jobs
 python3 page.py --avalik     # avalik leht dp2/site/index.html
+python3 viewer3d.py          # 3D-vaate andmed dp2/site3d/data/
 ```
+
+3D-vaade loeb andmed `fetch`-iga, nii et ava see veebiserveri kaudu, näiteks `cd dp2/site3d && python3 -m http.server`.
 
 Skriptides on absoluutne tee `/home/user/kaagvere-moisa-peahoone-eskiis`; mujal käivitamiseks muuda see ära.
 

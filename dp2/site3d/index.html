@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaagvere DP: lahendused 3D-s</title>
+<meta name="claude:search" content="Interaktiivne 3D-mahumudel neljast detailplaneeringu lahendusest mõisa peahoone kohale koos kruntide, teede, puude ja vaatekoridoridega. Mudelit saab hiirega pöörata ja suumida, lahendusi vahetada ning valida vaate esiväljakult, tagaväljakult või linnulennult. Rohelise päisega leht, suur 3D-vaade ja numbrid lahenduse kohta. Arhitektuurne mahuuuring, eskiisi 3D-vaade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101512);--ink:light-dark(#18201b,#e6ece7);--mute:light-dark(#566159,#9fb0a4);
+--park:#23412f;--park2:light-dark(#e8efe9,#18241d);--larch:#b98a55;--brick:#9a4a32;--line:light-dark(#d5ddd7,#2b3a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--park);color:#f2f6f2;padding:28px 16px 18px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px;font-weight:800}
+.lead{margin:0 0 18px;max-width:70ch;color:#cfe0d3}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid #4f7a5f;background:transparent;color:#f2f6f2;font:600 15px/1.2 inherit;cursor:pointer;text-align:left}
+.seg button small{display:block;font-weight:400;color:#bcd3c2;font-size:13px}
+.seg button[aria-pressed=true]{background:#f2f6f2;color:var(--park);border-color:#f2f6f2}
+.seg button[aria-pressed=true] small{color:#3d5a47}
+button:focus-visible,input:focus-visible{outline:3px solid var(--larch);outline-offset:2px}
+#stage{position:relative;height:clamp(420px,72vh,780px);background:#cfd9de;overflow:hidden;touch-action:none}
+#stage canvas{display:block;width:100%;height:100%}
+#tags{position:absolute;inset:0;pointer-events:none}
+.tag{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font:600 13px/1.2 "Public Sans",sans-serif;color:#18201b;background:rgba(255,255,255,.86);padding:3px 7px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.tag.k{background:#23412f;color:#fff}.tag.h{background:#9a4a32;color:#fff}.tag.c{background:rgba(185,138,85,.92);color:#1b130b}
+.views{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 90px)}
+.views button{min-height:44px;padding:6px 12px;border:0;border-radius:10px;background:rgba(255,255,255,.9);color:#18201b;font:600 14px/1.2 inherit;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.views button[aria-pressed=true]{background:#23412f;color:#fff}
+#compass{position:absolute;right:12px;top:12px;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.9);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+#status{position:absolute;left:12px;bottom:12px;font:600 14px/1.3 inherit;color:#18201b;background:rgba(255,255,255,.9);padding:6px 10px;border-radius:8px}
+#status:empty{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px max(16px,calc((100% - 1240px) / 2 + 16px));border-bottom:1px solid var(--line);background:var(--park2)}
+.bar label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.bar input{width:20px;height:20px;accent-color:var(--park)}
+.sec{padding:0 16px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px 28px;padding:18px 0 8px}
+.fig b{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1.05;font-weight:800}
+.fig span{color:var(--mute);font-size:14px}
+.fig i{font-style:normal;color:var(--brick);font-weight:600}
+.notes{padding:8px 0 36px;color:var(--mute);font-size:15px}
+.notes p{margin:6px 0;max-width:80ch}
+h2{font-size:22px;line-height:1.2;margin:0;padding-top:22px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Kaagvere DP: lahendused 3D-s</h1>
+    <p class="lead">Neli kehtivate tingimuste piires lahendust peahoone kohale, koos valitsejamaja, idaosa ridaelamute, kruntide, teede ja puudega. Pööra hiirega või sõrmega, keri suumimiseks, parema nupu või kahe sõrmega nihuta.</p>
+    <div class="seg" id="vars" role="group" aria-label="Lahendus"></div>
+  </div>
+</header>
+<main>
+  <div id="stage" aria-label="3D-mudel">
+    <div id="tags"></div>
+    <div class="views" id="views" role="group" aria-label="Vaatepunkt">
+      <button data-v="S">Esiväljakult</button>
+      <button data-v="N">Tagaväljakult, jõe poolt</button>
+      <button data-v="A">Linnulennult</button>
+      <button data-v="P">Ülalt</button>
+    </div>
+    <svg id="compass" viewBox="-32 -32 64 64" aria-label="Põhjasuund"><g id="needle"><path d="M0-17 5 3 0-1-5 3Z" fill="#9a4a32"/><path d="M0 17 5 3 0-1-5 3Z" fill="#9aa59d"/></g><text id="nl" x="0" y="-21" font-size="11" font-weight="800" text-anchor="middle" fill="#18201b">P</text></svg>
+    <div id="status">Laen mudelit…</div>
+  </div>
+  <div class="bar" id="layers">
+    <label><input type="checkbox" id="l-plots" checked> Krundid K1–K4</label>
+    <label><input type="checkbox" id="l-cor" checked> Vaatekoridorid</label>
+    <label><input type="checkbox" id="l-zone" checked> Hoonestusala ja kõrguspiir</label>
+    <label><input type="checkbox" id="l-trees" checked> Puud</label>
+    <label><input type="checkbox" id="l-east" checked> Idaosa ridaelamud</label>
+    <label><input type="checkbox" id="l-lights"> Tänavavalgustid</label>
+    <label><input type="checkbox" id="l-labels" checked> Sildid</label>
+  </div>
+  <section class="wrap sec">
+  <h2 id="ftitle">Lahendus</h2>
+  <div class="figs" id="figs"></div>
+  <div class="notes">
+    <p>Maapind on mudelis tasane: platoo, tagaväljaku terrassid ja Emajõe kallas puuduvad [KONTROLLIMATA]. Krundid, puud ja vaatekoridorid on ET eskiisjoonise järgi, aknad on tinglikud. Idaosa ridaelamud B (5 boksi) ja E (4 boksi) ning valitsejamaja on kõigis lahendustes samad.</p>
+    <p>Pinnad, kõrgused ja kontrollid tulevad samast mudelist mis <a href="https://claude.ai/artifact/4vPnFAyzCYxvMUbDKNUXmm">DP nelja lahenduse leht</a>.</p>
+  </div>
+  </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i);
+const stage = $('stage'), tagsEl = $('tags'), statusEl = $('status');
+const NAMES = {'korterelamu': 'korterelamu', 'üksikelamu': 'üksikelamu (villa)', 'ridaelamu': 'ridaelamu'};
+const nf = (x, d = 0) => Number(x).toLocaleString('et-EE', {minimumFractionDigits: d, maximumFractionDigits: d});
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+// kohalik raam (m, z üles) -> three.js (y üles): (x, z, -y)
+const P = (x, y, z = 0) => new THREE.Vector3(x, z, -y);
+const C = a => [a[0] / 100, a[1] / 100];
+
+if (!window.THREE || !THREE.OrbitControls) { statusEl.textContent = '3D-teek ei laadinud. Kontrolli võrguühendust ja laadi leht uuesti.'; throw new Error('three missing'); }
+
+const renderer = new THREE.WebGLRenderer({antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xcfd9de);
+scene.fog = new THREE.Fog(0xcfd9de, 420, 1100);
+const camera = new THREE.PerspectiveCamera(42, 1, 0.3, 3000);
+const controls = new THREE.OrbitControls(camera, renderer.domElement);
+controls.maxPolarAngle = Math.PI / 2 - 0.01;
+controls.minDistance = 2; controls.maxDistance = 900;
+controls.screenSpacePanning = true;
+
+scene.add(new THREE.HemisphereLight(0xf3f6f9, 0xb3ad9c, 0.86));
+const sun = new THREE.DirectionalLight(0xfff4e6, 0.74);
+{ // päike edelast (asimuut 210°, kõrgus 40°); kohaliku +Y asimuut 331,5°
+  const a = (210 - 331.5) * Math.PI / 180, el = 40 * Math.PI / 180, c = P(76, -6);
+  sun.position.copy(c).add(P(Math.sin(a) * Math.cos(el) * 400, Math.cos(a) * Math.cos(el) * 400, Math.sin(el) * 400));
+  sun.target.position.copy(c);
+  Object.assign(sun.shadow.camera, {left: -175, right: 175, top: 175, bottom: -175, near: 10, far: 900});
+  sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0006; sun.castShadow = true;
+  scene.add(sun, sun.target);
+}
+const north = P(Math.sin(28.5 * Math.PI / 180), Math.cos(28.5 * Math.PI / 180)).normalize();
+
+const layers = {plots: new THREE.Group(), cor: new THREE.Group(), zone: new THREE.Group(), trees: new THREE.Group(), east: new THREE.Group(), lights: new THREE.Group()};
+Object.values(layers).forEach(g => scene.add(g));
+let varGroup = new THREE.Group(); scene.add(varGroup);
+const tags = []; // {el, pos, layer, vari}
+
+function addTag(text, pos, layer, cls = '', vari = false) {
+  const el = document.createElement('div'); el.className = 'tag ' + cls; el.textContent = text; tagsEl.appendChild(el);
+  tags.push({el, pos, layer, vari}); return el;
+}
+function shapeOf(o, h = []) {
+  const pts = []; for (let i = 0; i < o.length; i += 2) pts.push(new THREE.Vector2(o[i] / 100, o[i + 1] / 100));
+  const s = new THREE.Shape(pts);
+  h.forEach(r => { const q = []; for (let i = 0; i < r.length; i += 2) q.push(new THREE.Vector2(r[i] / 100, r[i + 1] / 100)); s.holes.push(new THREE.Path(q)); });
+  return s;
+}
+function flat(o, h, color, y, opacity = 1) {
+  const m = new THREE.Mesh(new THREE.ShapeGeometry(shapeOf(o, h)), new THREE.MeshLambertMaterial({color, transparent: opacity < 1, opacity, depthWrite: opacity === 1}));
+  m.rotation.x = -Math.PI / 2; m.position.y = y; m.receiveShadow = true; return m;
+}
+function outline(o, color, y, dashed = false) {
+  const pts = []; for (let i = 0; i < o.length; i += 2) pts.push(P(o[i] / 100, o[i + 1] / 100, y)); pts.push(pts[0].clone());
+  const g = new THREE.BufferGeometry().setFromPoints(pts);
+  const l = dashed ? new THREE.Line(g, new THREE.LineDashedMaterial({color, dashSize: 2.2, gapSize: 1.4})) : new THREE.Line(g, new THREE.LineBasicMaterial({color}));
+  if (dashed) l.computeLineDistances(); return l;
+}
+function meshGroups(groups) {
+  const out = new THREE.Group();
+  for (const g of groups) {
+    const v = g.v, pos = new Float32Array(v.length);
+    for (let i = 0; i < v.length; i += 3) { pos[i] = v[i] / 100; pos[i + 1] = v[i + 2] / 100; pos[i + 2] = -v[i + 1] / 100; }
+    let geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setIndex(g.i); geo = geo.toNonIndexed(); geo.computeVertexNormals();
+    const mat = new THREE.MeshStandardMaterial({color: new THREE.Color('#' + g.c), roughness: g.m === 'roof' ? 0.55 : 0.86, metalness: g.m === 'roof' || g.m === 'steel' ? 0.25 : 0,
+      flatShading: true, side: THREE.DoubleSide, transparent: g.a < 1, opacity: g.a, depthWrite: g.a >= 0.6});
+    const mesh = new THREE.Mesh(geo, mat); mesh.castShadow = g.a >= 0.6; mesh.receiveShadow = true; out.add(mesh);
+  }
+  return out;
+}
+function trees(list, into) {
+  const n = list.length, dummy = new THREE.Object3D();
+  const crown = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), new THREE.MeshStandardMaterial({flatShading: true, roughness: 0.95}), n);
+  const trunk = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.16, 0.24, 1, 6), new THREE.MeshStandardMaterial({color: 0x5b4a3a, roughness: 1}), n);
+  const col = {I: new THREE.Color(0x2f5a34), II: new THREE.Color(0x3f6b3a), III: new THREE.Color(0x6f9a55)};
+  list.forEach((t, i) => {
+    const [cls, x, y, r, h] = t, cy = Math.max(h - r, r * 0.9);
+    dummy.position.copy(P(x / 100, y / 100, cy)); dummy.scale.set(r, Math.min(r * 1.1, cy), r); dummy.rotation.set(0, i, 0); dummy.updateMatrix();
+    crown.setMatrixAt(i, dummy.matrix); crown.setColorAt(i, col[cls] || col.III);
+    dummy.position.copy(P(x / 100, y / 100, cy / 2)); dummy.scale.set(1, cy, 1); dummy.rotation.set(0, 0, 0); dummy.updateMatrix();
+    trunk.setMatrixAt(i, dummy.matrix);
+  });
+  crown.castShadow = trunk.castShadow = true; crown.receiveShadow = true;
+  into.add(crown, trunk);
+}
+
+// ------------------------------------------------------------ ühine maastik
+let COMMON = null, INDEX = [];
+const cache = {};
+async function getJSON(url, label) {
+  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status);
+  const rd = r.body && r.body.getReader ? r.body.getReader() : null;
+  if (!rd) return r.json();
+  const parts = []; let got = 0;
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; statusEl.textContent = label + ' ' + nf(got / 1024) + ' kB'; }
+  const all = new Uint8Array(got); let o = 0; for (const p of parts) { all.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(all));
+}
+function buildCommon(d) {
+  const base = new THREE.Mesh(new THREE.PlaneGeometry(1600, 1600), new THREE.MeshLambertMaterial({color: 0x7c9464}));
+  base.rotation.x = -Math.PI / 2; base.position.set(76, -0.03, 6); base.receiveShadow = true; scene.add(base);
+  d.site.forEach(p => { scene.add(flat(p.o, p.h, 0x93ad70, 0)); scene.add(outline(p.o, 0xf4f1e8, 0.07)); });
+  const GC = {asphalt: 0x5a5e61, gravel: 0xc4bcae, walk: 0xb1a794, water: 0x55798a};
+  d.ground.forEach(g => scene.add(flat(g.o, g.h, GC[g.k] || 0x999999, g.k === 'water' ? 0.015 : 0.03)));
+  d.plots.forEach(p => {
+    p.p.forEach(q => layers.plots.add(outline(q.o, 0xffffff, 0.11, true)));
+    const [x, y] = C(p.c); addTag(p.k + ' · ' + nf(p.a) + ' m²', P(x, y, 1.5), 'plots', 'k');
+  });
+  d.cor.forEach(c => c.p.forEach(q => { const m = flat(q.o, q.h, 0xb98a55, 0.09, 0.2); m.receiveShadow = false; layers.cor.add(m); layers.cor.add(outline(q.o, 0x8a5f2f, 0.1)); }));
+  d.zone.forEach(z => layers.zone.add(outline(z.o, 0x9a4a32, 0.12, true)));
+  d.east.forEach(e => layers.east.add(meshGroups(e.g)));
+  { // valgustid 5 m postid
+    const n = d.lights.length, dm = new THREE.Object3D();
+    const pole = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.06, 0.08, 5, 6), new THREE.MeshStandardMaterial({color: 0x2a2d30}), n);
+    const lamp = new THREE.InstancedMesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshStandardMaterial({color: 0xfff3c4, emissive: 0x665c33}), n);
+    d.lights.forEach((l, i) => {
+      dm.position.copy(P(l[0] / 100, l[1] / 100, 2.5)); dm.updateMatrix(); pole.setMatrixAt(i, dm.matrix);
+      dm.position.copy(P(l[0] / 100, l[1] / 100, 5.1)); dm.updateMatrix(); lamp.setMatrixAt(i, dm.matrix);
+    });
+    layers.lights.add(pole, lamp);
+  }
+  d.labels.forEach(l => {
+    const [x, y] = C(l.p); const t = l.t;
+    const layer = t.startsWith('Vaatekoridor') ? 'cor' : t.startsWith('ET hoonestus') ? 'zone' : t.startsWith('Ridaelamu') ? 'east' : 'labels';
+    addTag(t, P(x, y, t.startsWith('Ridaelamu') ? 10.5 : 2), layer, t.startsWith('Vaatekoridor') ? 'c' : '');
+  });
+}
+
+// ------------------------------------------------------------ lahendus
+let cur = null;
+function showVariant(key, d) {
+  scene.remove(varGroup); varGroup.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) o.material.dispose(); });
+  for (let i = tags.length - 1; i >= 0; i--) if (tags[i].vari) { tags[i].el.remove(); tags.splice(i, 1); }
+  varGroup = new THREE.Group(); scene.add(varGroup);
+  varGroup.add(meshGroups(d.g));
+  const tg = new THREE.Group(); trees(d.trees, tg); tg.userData.layer = 'trees'; varGroup.add(tg);
+  const f = d.info, r = f.ridge_at.map(v => v / 100);
+  { // harja kõrgus ja kõrguspiir
+    const zg = new THREE.Group(); zg.userData.layer = 'zone';
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints([P(r[0], r[1], 0), P(r[0], r[1], r[2])]), new THREE.LineBasicMaterial({color: 0x9a4a32}));
+    const dot = new THREE.Mesh(new THREE.SphereGeometry(0.28, 10, 8), new THREE.MeshBasicMaterial({color: 0x9a4a32})); dot.position.copy(P(r[0], r[1], r[2]));
+    zg.add(ln, dot);
+    COMMON.zone.forEach(z => {
+      const pl = flat(z.o, z.h, 0x9a4a32, f.limit, 0.13); pl.receiveShadow = false; pl.material.side = THREE.DoubleSide; pl.userData.ceiling = f.limit; zg.add(pl);
+      zg.add(outline(z.o, 0x9a4a32, f.limit, false));
+      const [x, y] = [z.o[0] / 100, z.o[1] / 100];
+      addTag('ÜP kõrguspiir ' + nf(f.limit) + ' m', P(x, y, f.limit), 'zone', 'h', true);
+    });
+    addTag('Hari +' + nf(f.ridge, 2) + ' m', P(r[0], r[1], r[2] + 0.4), 'zone', 'h', true);
+    varGroup.add(zg);
+  }
+  cur = key; applyLayers(); figures(f); render();
+}
+function figures(f) {
+  $('ftitle').textContent = f.key + ' ' + f.title + ': ' + (NAMES[f.kind] || f.kind);
+  const units = f.n_units_max > f.n_units ? nf(f.n_units) + ' <i>jagatuna ' + nf(f.n_units_max) + '</i>' : nf(f.n_units);
+  const items = [
+    [nf(f.foot, 1) + ' m²', 'peahoone ehitisealune pind, ET piir 400 m²'],
+    ['+' + nf(f.ridge, 2) + ' m', 'harja kõrgus, ÜP piir ' + nf(f.limit) + ' m'],
+    [f.three_pct ? nf(f.three_pct, 1) + ' %' : 'puudub', 'kolmekorruseline osa, ÜP piir 50 %'],
+    [units, 'eluaset peahoones'],
+    [nf(f.units), 'eluaset kogu arenduses (peahoone, idaosa ' + nf(f.east_units) + ', valitsejamaja ' + nf(f.vm_units) + ')'],
+  ];
+  $('figs').innerHTML = items.map(([b, s]) => '<div class="fig"><b>' + b + '</b><span>' + esc(s) + '</span></div>').join('');
+}
+
+// ------------------------------------------------------------ kaamera ja kuvamine
+const VIEW = {P: {cam: [76, -6.5, 420], tgt: [76, -6, 0], fov: 40}};   // ülalt: põhja pool (+y, jõgi) üleval
+function setView(k) {
+  const v = VIEW[k] || (COMMON && COMMON.views[k]); if (!v) return;
+  baseFov = v.fov; camera.position.copy(P(...v.cam)); controls.target.copy(P(...v.tgt));
+  fitFov(); controls.update();
+  document.querySelectorAll('#views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === k));
+  state.view = k; render();
+}
+function applyLayers() {
+  const on = id => $('l-' + id).checked;
+  for (const k in layers) layers[k].visible = on(k);
+  varGroup.children.forEach(c => { if (c.userData.layer) c.visible = on(c.userData.layer); });
+  state.layers = Object.fromEntries(['plots', 'cor', 'zone', 'trees', 'east', 'lights', 'labels'].map(k => [k, on(k)]));
+  render();
+}
+const v3 = new THREE.Vector3();
+function placeTags() {
+  const w = stage.clientWidth, h = stage.clientHeight, showAll = $('l-labels').checked;
+  for (const t of tags) {
+    const vis = showAll && (t.layer === 'labels' || $('l-' + t.layer).checked);
+    v3.copy(t.pos).project(camera);
+    const ok = vis && !t.hidden && v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1;
+    t.el.style.display = ok ? '' : 'none';
+    if (ok) { t.el.style.left = ((v3.x + 1) / 2 * w).toFixed(1) + 'px'; t.el.style.top = ((1 - v3.y) / 2 * h).toFixed(1) + 'px'; }
+  }
+  const fw = new THREE.Vector3(), up = new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld, 1);
+  camera.getWorldDirection(fw);
+  const gx = fw.x + up.x, gz = fw.z + up.z;            // ekraani ülessuund maapinnal
+  let ang = Math.atan2(gx * north.z - gz * north.x, gx * north.x + gz * north.z);
+  if (!isFinite(ang)) ang = 0;
+  $('needle').setAttribute('transform', 'rotate(' + (ang * 180 / Math.PI).toFixed(1) + ')');
+  $('nl').setAttribute('x', (Math.sin(ang) * 24).toFixed(1)); $('nl').setAttribute('y', (-Math.cos(ang) * 24 + 4).toFixed(1));
+}
+let queued = false;
+function render() {
+  if (queued) return; queued = true;
+  requestAnimationFrame(() => {
+    queued = false;
+    varGroup.traverse(o => { if (o.userData.ceiling) o.visible = camera.position.y > o.userData.ceiling + 1; });
+    renderer.render(scene, camera); placeTags();
+    clearTimeout(occT); occT = setTimeout(occlude, 160);
+  });
+}
+// hoone taha jäävad sildid peidetakse, kui kaamera on peatunud
+let occT = 0;
+const ray = new THREE.Raycaster();
+function occlude() {
+  const occ = [layers.east, ...varGroup.children.filter(c => !c.userData.layer)];
+  const dir = new THREE.Vector3();
+  for (const t of tags) {
+    dir.copy(t.pos).sub(camera.position); const dist = dir.length(); dir.normalize();
+    ray.set(camera.position, dir); ray.far = dist - 2;
+    t.hidden = ray.intersectObjects(occ.filter(o => o.visible), true).length > 0;
+  }
+  placeTags();
+}
+// kitsal ekraanil hoitakse sama horisontaalne vaatenurk nagu laial (16:10), et hoone mahuks kaadrisse
+let baseFov = 42;
+function fitFov() {
+  const a = camera.aspect, ref = 1.6;
+  camera.fov = a >= ref ? baseFov : 2 * Math.atan(Math.tan(baseFov * Math.PI / 360) * ref / a) * 180 / Math.PI;
+  camera.fov = Math.min(camera.fov, 100); camera.updateProjectionMatrix();
+}
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; fitFov(); render();
+}
+const ro = new ResizeObserver(resize); ro.observe(stage);
+controls.addEventListener('change', () => { state.cam = camera.position.toArray(); state.tgt = controls.target.toArray(); render(); });
+
+// ------------------------------------------------------------ olek, nupud
+const state = {v: 'DP-1', view: 'A', layers: null, cam: null, tgt: null};
+async function choose(key, push = true) {
+  if (!INDEX.some(i => i.key === key)) key = INDEX[0].key;
+  state.v = key;
+  document.querySelectorAll('#vars button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === key));
+  if (push && location.hash !== '#' + key.toLowerCase()) history.replaceState(null, '', '#' + key.toLowerCase());
+  try {
+    statusEl.textContent = 'Laen ' + key + '…';
+    const d = cache[key] || (cache[key] = await getJSON('data/' + key + '.json', 'Laen ' + key));
+    if (state.v === key) showVariant(key, d);
+    statusEl.textContent = '';
+  } catch (e) { statusEl.textContent = 'Mudeli laadimine ebaõnnestus: ' + e.message; }
+}
+document.querySelectorAll('#views button').forEach(b => b.addEventListener('click', () => setView(b.dataset.v)));
+document.querySelectorAll('#layers input').forEach(i => i.addEventListener('change', applyLayers));
+addEventListener('hashchange', () => { const k = location.hash.slice(1).toUpperCase(); if (k && k !== state.v) choose(k, false); });
+
+async function start(saved) {
+  try {
+    INDEX = await getJSON('data/index.json', 'Laen');
+    COMMON = await getJSON('data/common.json', 'Laen maastikku');
+  } catch (e) { statusEl.textContent = 'Andmete laadimine ebaõnnestus: ' + e.message; return; }
+  $('vars').innerHTML = INDEX.map(i => '<button data-k="' + esc(i.key) + '" aria-pressed="false">' + esc(i.key) + '<small>' + esc(i.title) + '</small></button>').join('');
+  document.querySelectorAll('#vars button').forEach(b => b.addEventListener('click', () => choose(b.dataset.k)));
+  buildCommon(COMMON);
+  if (saved && saved.layers) for (const k in saved.layers) { const el = $('l-' + k); if (el) el.checked = !!saved.layers[k]; }
+  const hk = location.hash.slice(1).toUpperCase();
+  setView(saved && saved.view || 'A');
+  if (saved && saved.cam && saved.tgt) { camera.position.fromArray(saved.cam); controls.target.fromArray(saved.tgt); controls.update(); }
+  await choose(INDEX.some(i => i.key === hk) ? hk : (saved && saved.v) || 'DP-1');
+}
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => JSON.parse(JSON.stringify(state)));
+if (hot && hot.ready) hot.ready(start); else start(hot && hot.data || {});
+}
+</script>
+</body>
+</html>
